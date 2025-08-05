@@ -18,3 +18,13 @@ En un intento por reducir esta carga sobre el sistema, iniciativas como la de la
 Ante esta problemática, se evidencia la necesidad de adoptar soluciones que fortalezcan la capacidad de respuesta de las entidades públicas y privadas, al tiempo que se promueve la participación activa de la ciudadanía. En ese sentido, la propuesta de un sistema como Zerbin se enmarca como una herramienta tecnológica que busca integrar el uso de dispositivos móviles, la geolocalización y el reporte ciudadano como una estrategia efectiva para identificar puntos críticos de acumulación de residuos. 
 
 Aunque esta sección se centra en el diagnóstico del problema, es importante señalar que la tecnología puede jugar un papel crucial en la detección, análisis y mitigación del impacto ambiental derivado de la mala disposición de basuras en Medellín.
+
+
+| Persona                         | Correo                        | Rol                        |
+|---------------------------------|-------------------------------|----------------------------|
+| Juan Diego Robles de la Ossa   | jdroblesl@eafit.edu.co        | Scrum Master               |
+| Yasir Enrique Blandon Varela   | yeblandonv@eafit.edu.co       | Arquitecto de Software     |
+| Santiago Palacio García        | spalaciog5@eafit.edu.co       | Tester                     |
+| Juan Pablo Rúa Cartagena       | jpruac@eafit.edu.co           | Experiencia de Usuario     |
+| Lorena Goez Ruiz               | lgoezr1@eafit.edu.co          | Desarrolladora de software |
+| Juan Manuel Montoya Arango     | jmmontoya5@eafit.edu.co       | Desarrollador de software  |
