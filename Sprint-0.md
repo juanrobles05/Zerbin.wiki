@@ -228,7 +228,7 @@ Pantallas:
 
 ## Story mapping
 
-<img width="5426" height="3200" alt="User Story Mapping" src="https://github.com/user-attachments/assets/93543b50-9094-44ee-8ad4-2eb454e35932" />
+<img width="3426" height="1200" alt="User Story Mapping" src="https://github.com/user-attachments/assets/93543b50-9094-44ee-8ad4-2eb454e35932" />
 
 ## Backlog
 
