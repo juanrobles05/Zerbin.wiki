@@ -203,4 +203,263 @@ Pantallas:
 <img width="1050" height="351" alt="Imagen6" src="https://github.com/user-attachments/assets/1313560e-9929-4218-b1d6-4420ad213a6c" />
 
 
+-	**Descripción:** Litterati es una aplicación móvil que permite a los usuarios tomar fotos de basura que encuentran en la calle y estos recogen para clasificarla y contribuir a una base de datos global sobre residuos.
+
+-	**Diferenciador:** No notifica a servicios de recolección; se enfoca en campañas y análisis de datos.
+
+
+•	**TrashOut:**
+
+URL: <https://www.trashout.ngo/>
+Pantallas:
+
+<img width="1050" height="527" alt="Imagen7" src="https://github.com/user-attachments/assets/d9f0489a-4ff3-4243-a62b-52b04081a86a" />
+<img width="1050" height="795" alt="Imagen8" src="https://github.com/user-attachments/assets/20ab240e-46c6-4070-b549-060f5da9465f" />
+
+
+-	**Descripción:** Aplicación que permite reportar o enviar actualizaciones sobre vertederos ilegales o acumulaciones de basura. Los reportes son públicos y se comunican con ONGs y gobiernos.
+
+-	**Diferenciador:** Está enfocada a sitios ilegales y a grandes acumulaciones de basura, no a residuos individuales en la vía pública como Zerbin.
+
+
+# Sección 3. User Story Mapping y Backlog del Producto
+
+## Story mapping
+
+<img width="1352" height="784" alt="Imagen9" src="https://github.com/user-attachments/assets/cfa8d6e2-413a-4ff2-84f9-d3eda546c6e7" />
+
+
+# Sección 4. Diseño de La Arquitectura
+
+## Alcance
+
+El producto mínimo viable de Zerbin se centrará en facilitar la recolección de residuos mal ubicados de Medellín, lo que permitirá a los ciudadanos reportarlos a través de la app. El objetivo inmediato es apoyar a las empresas recolectoras identificando la ubicación y el tipo de residuo mediante el uso de algoritmos, para luego emitir una alerta que permita actuar con rapidez. Las funcionalidades básicas que se cubrirán en este MVP son: captura de imagen del residuo, geolocalización automática, envío de los datos al backend, clasificación automática del tipo de residuo mediante IA y alerta a la entidad recolectora.
+
+## Dimensiones del sistema y Requisitos no funcionales
+
+| ID   | Requisito No Funcional                                                                                  | Prioridad |
+|------|----------------------------------------------------------------------------------------------------------|-----------|
+| RNF1 | El sistema debe dar una respuesta al usuario en menos de 2 segundos tras enviar un reporte.             | ALTA      |
+| RNF2 | Debe soportar al menos 10 peticiones simultáneas sin degradar el rendimiento.                           | ALTA      |
+| RNF3 | Los datos del usuario deben ser tratados de forma segura y confidencial.                                | ALTA      |
+| RNF4 | El sistema debe tener una disponibilidad del 99% durante horarios diurnos.                              | MEDIA     |
+| RNF5 | La interfaz de usuario debe ser intuitiva y accesible para personas sin conocimientos técnicos.         | ALTA      |
+| RNF6 | La app debe ser compatible con dispositivos Android e iOS (multiplataforma).                            | ALTA      |
+| RNF7 | El sistema debe ser escalable para atender un crecimiento en el número de usuarios.                     | MEDIA     |
+
+## Modelado de Dominio
+
+-	**Usuario:** Ciudadano que reporta la basura. Puede tomar fotos, permitir acceso al GPS y enviar reportes al sistema.
+
+-	**Reporte:** Registro que contiene la imagen del residuo, su ubicación, fecha, hora y tipo de residuo detectado.
+
+-	**Residuo:** Elemento que ha sido clasificado por el sistema (orgánico, plástico, escombro, etc.).
+
+-	**Administrador:** Persona encargada de gestionar los reportes, consultar estadísticas y coordinar la recolección.
+
+-	**Sistema de recompensas:** Mecanismo que entrega puntos o cupones a usuarios registrados por participar activamente.
+
+-	**Ubicación:**  Datos geográficos asociados al reporte (latitud, longitud, dirección aproximada).
+
+-	**Notificación:** Mensaje enviado al administrador o al usuario, ya sea para alertar sobre un nuevo reporte o confirmar la acción.
+
+**Diagrama UML**
+
+![Imagen10](https://github.com/user-attachments/assets/2eaa6b2e-a634-4b57-8650-a7d351f7921f)
+
+## Descripción de los componentes
+
+**1.	Aplicación Móvil (Cliente)**
+
+**Descripción:**
+
+Es la interfaz principal del usuario. Permite capturar fotografías, obtener la ubicación mediante GPS y enviar los reportes a través de internet. Está diseñada para ser intuitiva, rápida y funcional en Android e iOS.
+
+**Función:**
+
+Permite al usuario capturar imágenes de residuos, obtener la ubicación geográfica, y enviar reportes al backend.
+
+**Tecnología:**
+
+**-**	React Native
+
+**-**	React Navigation, Axios, Expo Camera, Expo Location
+
+**-**	API REST
+
+**2.	API REST (Backend / Servidor de Aplicación)**
+
+**Descripción:**
+
+Es el núcleo lógico del sistema. Aquí se reciben los datos enviados por los usuarios, se procesan, se almacenan en la base de datos y se generan respuestas o notificaciones.
+
+**Función:**
+
+Gestiona la lógica de negocio, recibe y procesa los reportes, almacena información, clasifica residuos con IA, y emite alertas.
+
+**Tecnología:**
+
+**-**	Python
+
+**-**	FastAPI (o Django Rest Framework)
+
+**-**	Middleware de autenticación JWT u OAuth2
+
+**3.	Módulo de Inteligencia Artificial (Clasificador de Residuos)**
+
+**Descripción:**
+
+Este módulo procesa las imágenes enviadas para identificar el tipo de residuo. Utiliza redes neuronales entrenadas con un dataset de imágenes de basura para lograr una clasificación precisa.
+
+**Función:**
+
+Clasifica automáticamente el tipo de residuo en la imagen (orgánico, plástico, escombros, etc.).
+
+**Tecnología:**
+
+**-**	TensorFlow, PyTorch o Teachable Machine
+
+**-**	Modelo CNN
+
+**-**	Integración desde el backend
+
+**4.	Base de Datos**
+
+**Descripción:**
+
+Sistema encargado de almacenar toda la información estructurada del sistema: usuarios, reportes, coordenadas, clasificaciones, fechas, y más.
+
+**Función:**
+
+Almacena usuarios, reportes, imágenes referenciadas, coordenadas, fechas, tipo de residuo, entre otros.
+
+**Tecnología:**
+
+**-**	PostgreSQL
+
+**-**	ORM: SQLAlchemy o Django ORM
+
+**-**	Cifrado de datos sensibles
+
+**5.	Almacenamiento de Imágenes**
+
+**Descripción:**
+
+Almacén seguro para las imágenes enviadas por los usuarios. Se busca durabilidad, disponibilidad y facilidad de acceso para visualizarlas desde el panel de administración.
+
+**Función:**
+
+Guardar las fotografías enviadas por los usuarios.
+
+**Tecnología:**
+
+**-**	Amazon S3
+
+**-**	Firebase Storage
+
+**-**	Almacenamiento local (para pruebas)
+
+**6.	Panel de Administración Web**
+
+**Descripción:**
+
+Aplicación web interna desde donde los administradores pueden visualizar los reportes, mapas, estadísticas, y controlar el sistema.
+
+**Función:**
+
+Permite a los administradores visualizar los reportes, estadísticas, mapas y gestionar la base de datos.
+
+**Tecnología:**
+
+**-**	React.js
+
+**-**	Chart.js, Leaflet o Google Maps JS API
+
+**7.	Servicios de Geolocalización**
+
+**Descripción:**
+
+Permiten identificar con precisión la ubicación donde se capturó la imagen, así como mostrar los reportes sobre un mapa.
+
+**Función:**
+
+Obtener latitud y longitud del usuario, mostrar puntos en mapa.
+
+**Tecnología:**
+
+**-**	Google Maps API
+
+**-**	Mapbox
+
+**-**	OpenStreetMap
+
+**8.	Sistema de Notificaciones**
+
+**Descripción:**
+
+Subsistema encargado de enviar notificaciones push o correos electrónicos con avisos importantes al usuario o alertas al administrador.
+
+**Función:**
+
+Enviar notificaciones al usuario y alertas al administrador.
+
+**Tecnología:**
+
+**-**	Firebase Cloud Messaging (FCM)
+
+**-**	SendGrid o SMTP
+
+**9.	Módulo de Recompensas (Opcional/MVP+)**
+
+**Descripción:**
+
+Sistema de motivación ciudadana que otorga puntos, cupones o beneficios a quienes reporten de forma frecuente.
+
+**Función:**
+
+Asignar puntos o cupones a usuarios por reportes útiles.
+
+**Tecnología:**
+
+**-**	Lógica en backend (FastAPI/Django)
+
+**-**	Tabla adicional en base de datos
+
+## Diagrama de los componentes del sistema
+
+<img width="820" height="433" alt="Imagen11" src="https://github.com/user-attachments/assets/e435204c-a153-4a34-8b9a-27a6ab1fad66" />
+
+La arquitectura propuesta para Zerbin se basa en un modelo cliente-servidor modular, ideal para las necesidades del proyecto. El cliente, representado por la app móvil en React Native, permite a los usuarios capturar imágenes y ubicación desde su dispositivo y enviarlas al servidor backend, desarrollado con FastAPI y expuesto a través de una API REST.
+
+El servidor se encarga de validar y procesar los datos, coordinar la base de datos PostgreSQL, el almacenamiento de imágenes en la nube y el módulo de inteligencia artificial, que clasifica automáticamente el tipo de residuo. Además, permite la gestión de reportes a través de un panel administrativo web y el envío de notificaciones push al usuario. Esta arquitectura es clara, escalable y eficiente, permitiendo integrar todos los componentes necesarios sin complicar el desarrollo, y dejando la puerta abierta para futuras mejoras o crecimiento del sistema.
+
+
+## Tecnologías a emplear
+
+| Componente              | Tecnología o Plataforma                       | Descripción                                                                 |
+|-------------------------|-----------------------------------------------|-----------------------------------------------------------------------------|
+| App móvil               | React Native                                  | Framework para desarrollo de apps móviles multiplataforma.                 |
+| Backend                 | FastAPI / Django                              | Manejo de lógica de negocio, rutas API REST, y lógica de IA.              |
+| Base de datos           | PostgreSQL                                    | Almacenamiento estructurado, robusto y escalable.                          |
+| Clasificador IA         | TensorFlow / PyTorch                          | Reconocimiento y clasificación de residuos desde imágenes.                 |
+| Almacenamiento imágenes | Amazon S3 / Firebase Storage                  | Almacenamiento de fotos subidas por usuarios.                              |
+| Geolocalización         | Google Maps API / Mapbox                      | Ubicación geográfica del reporte.                                          |
+| Panel Admin Web         | React.js / Vue.js                             | Gestión interna de los reportes y monitoreo.                               |
+| Notificaciones push     | Firebase Cloud Messaging (FCM)                | Envío de alertas y confirmaciones a los usuarios.                          |
+| Autenticación           | Firebase Auth / JWT / OAuth2                  | Control de acceso para usuarios y administradores.                         |
+| Infraestructura         | AWS / Google Cloud / Railway / Vercel         | Despliegue del backend, frontend y servicios auxiliares.                   |
+
+
+# Conclusión 
+
+El desarrollo del proyecto Zerbin ha permitido consolidar una propuesta tecnológica que busca abordar una de las problemáticas ambientales y urbanas más persistentes en la ciudad de Medellín: la presencia de residuos mal dispuestos en espacios públicos. Esta problemática, que afecta no solo la estética de la ciudad sino también la salud pública y el funcionamiento adecuado de su infraestructura (como los sistemas de alcantarillado), exige soluciones que trasciendan las campañas tradicionales para frenar este fenómeno. En este contexto, Zerbin surge como una herramienta que integra la tecnología, la participación ciudadana y la gestión urbana en una sola plataforma, con el propósito de generar un impacto positivo y medible en la calidad del entorno urbano.
+
+El proceso de diseño y análisis arquitectónico del sistema ha permitido identificar los elementos fundamentales que darán soporte al correcto funcionamiento del software. Cada componente definido responde a necesidades específicas, desde la facilidad de uso para el ciudadano común hasta la capacidad del sistema para procesar y analizar grandes volúmenes de datos en tiempo real. La arquitectura del sistema modular, escalable y segura ha sido diseñada cuidadosamente para asegurar un desarrollo eficiente, una operación confiable y una evolución futura del producto. 
+
+La elección de tecnologías modernas y ampliamente soportadas como React Native, FastAPI, PostgreSQL, Firebase y servicios de mapas como Google Maps o Mapbox, no solo garantiza la viabilidad técnica del proyecto, sino que también permite una integración eficiente entre todos los módulos. Además, estas herramientas ofrecen un ecosistema flexible que facilitará futuras actualizaciones del sistema, tales como la visualización avanzada de zonas críticas, y la gamificación mediante recompensas.
+
+Más allá de su estructura técnica, Zerbin representa una visión de ciudad inteligente, donde la tecnología se convierte en una conexión entre el ciudadano y la administración pública para fomentar una cultura de corresponsabilidad ambiental. Al empoderar a los usuarios con una herramienta intuitiva y efectiva, se promueve un cambio en los hábitos cotidianos y se construye una red de vigilancia ciudadana que puede transformar progresivamente la forma en que se maneja el espacio urbano.
+
+En conclusión, este proyecto no solo cumple con los requerimientos académicos del curso integrando conocimientos de diseño de software, arquitectura de sistemas, usabilidad y gestión de proyectos, sino que también plantea una solución con alto potencial de impacto real. Zerbin demuestra que la tecnología, cuando se orienta correctamente, puede convertirse en una gran herramienta de transformación social, ambiental y cultural.
+
 
