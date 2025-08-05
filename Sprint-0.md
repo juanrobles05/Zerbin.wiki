@@ -228,8 +228,16 @@ Pantallas:
 
 ## Story mapping
 
-<img width="1352" height="784" alt="Imagen9" src="https://github.com/user-attachments/assets/cfa8d6e2-413a-4ff2-84f9-d3eda546c6e7" />
+<img width="5426" height="3200" alt="User Story Mapping" src="https://github.com/user-attachments/assets/93543b50-9094-44ee-8ad4-2eb454e35932" />
 
+## Backlog
+
+<img width="1366" height="551" alt="image" src="https://github.com/user-attachments/assets/30d6a6f5-2a6d-410f-9450-d338cdac0989" />
+<img width="1354" height="545" alt="image" src="https://github.com/user-attachments/assets/8e4fb7ba-74d3-41bf-91a0-8506efc562b1" />
+
+## Sprint 1 Planning
+
+<img width="1365" height="535" alt="image" src="https://github.com/user-attachments/assets/63f4c55e-461b-4def-b614-b150515e3c11" />
 
 # Sección 4. Diseño de La Arquitectura
 
