@@ -139,15 +139,15 @@ Puede estar involucrado en la toma de decisiones operativas.
 
 -	**Participantes:** 
 
-**Cliente:** Juan Gui Flórez G.
+**- Cliente:** Juan Gui Flórez G.
 
-Lorena Goez Ruiz
+- Lorena Goez Ruiz
  
-Santiago Palacios García
+- Santiago Palacios García
  
-Juan Manuel Montoya Arango
+- Juan Manuel Montoya Arango
  
-Juan Diego Robles de la Ossa
+- Juan Diego Robles de la Ossa
 
 -	**Modalidad:** Reunión virtual por Google meet
 
