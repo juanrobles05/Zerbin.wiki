@@ -27,7 +27,7 @@ Aunque esta sección se centra en el diagnóstico del problema, es importante se
 | Juan Diego Robles de la Ossa   | jdroblesl@eafit.edu.co        | Scrum Master               |
 | Yasir Enrique Blandon Varela   | yeblandonv@eafit.edu.co       | Arquitecto de Software     |
 | Santiago Palacio García        | spalaciog5@eafit.edu.co       | Tester                     |
-| Juan Pablo Rúa Cartagena       | jpruac@eafit.edu.co           | Experiencia de Usuario     |
+| Juan Pablo Rúa Cartagena       | jpruac@eafit.edu.co           | Diseñador de producto / UX    |
 | Lorena Goez Ruiz               | lgoezr1@eafit.edu.co          | Desarrolladora de software |
 | Juan Manuel Montoya Arango     | jmmontoya5@eafit.edu.co       | Desarrollador de software  |
 
