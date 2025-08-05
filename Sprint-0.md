@@ -155,3 +155,8 @@ Puede estar involucrado en la toma de decisiones operativas.
 
 -	**Nota:** La reunión fue grabada y compartida al resto de miembros del equipo para hacerlos conocedores de la información tratada en la misma.
 
+**2.	Técnicas de Elicitación Usadas**
+
+
+
+
