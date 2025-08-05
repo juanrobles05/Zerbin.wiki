@@ -129,3 +129,25 @@ Puede estar involucrado en la toma de decisiones operativas.
 
 - **Comunicación cliente-servidor:** modelo en el que la app móvil (cliente) envía solicitudes al backend (servidor) para guardar o consultar información. El backend procesa estas solicitudes y devuelve respuestas.
 
+# Sección 2. Determinación de necesidades 
+
+## Requisitos funcionales
+
+**1.	Información General**
+
+-	**Fecha de reunión:** 02 de Agosto de 2025 a las 10:00 a.m.
+
+-	**Participantes: **
+
+•	**Cliente:** Juan Gui Flórez G.
+•	Lorena Goez Ruiz 
+•	Santiago Palacios García 
+•	Juan Manuel Montoya Arango 
+•	Juan Diego Robles de la Ossa
+
+-	**Modalidad:** Reunión virtual por Google meet
+
+-	**Objetivo:** Información general del proyecto y levantamiento de requisitos de la aplicación.
+
+-	**Nota:** La reunión fue grabada y compartida al resto de miembros del equipo para hacerlos conocedores de la información tratada en la misma.
+
