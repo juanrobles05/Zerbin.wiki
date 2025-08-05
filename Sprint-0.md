@@ -147,7 +147,7 @@ Puede estar involucrado en la toma de decisiones operativas.
  
 **-** Juan Manuel Montoya Arango
  
-**-**Juan Diego Robles de la Ossa
+**-** Juan Diego Robles de la Ossa
 
 -	**Modalidad:** Reunión virtual por Google meet
 
