@@ -1,6 +1,6 @@
-#Sección 1. Generalidades del Proyecto
+# Sección 1. Generalidades del Proyecto
 
-##Descripción del problema y su solución software
+## Descripción del problema y su solución software
 
 A lo largo de los años, la ciudad de Medellín se ha enfrentado a un problema creciente relacionado con la disposición inadecuada de los residuos sólidos. Aunque se han implementado campañas de concientización ciudadana e incluso sanciones económicas para quienes incumplen la normatividad, la situación continúa agravándose. 
 
