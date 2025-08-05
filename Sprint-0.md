@@ -196,6 +196,7 @@ Puede estar involucrado en la toma de decisiones operativas.
 •	**Litterati:**
 
 URL: <https://www.litterati.org/>
+
 Pantallas: 
 
 <img width="458" height="198" alt="Imagen4" src="https://github.com/user-attachments/assets/3b475ab7-07ef-414f-83b9-16adcaffe226" />
@@ -211,6 +212,7 @@ Pantallas:
 •	**TrashOut:**
 
 URL: <https://www.trashout.ngo/>
+
 Pantallas:
 
 <img width="1050" height="527" alt="Imagen7" src="https://github.com/user-attachments/assets/d9f0489a-4ff3-4243-a62b-52b04081a86a" />
@@ -427,7 +429,8 @@ Asignar puntos o cupones a usuarios por reportes útiles.
 
 ## Diagrama de los componentes del sistema
 
-<img width="820" height="433" alt="Imagen11" src="https://github.com/user-attachments/assets/e435204c-a153-4a34-8b9a-27a6ab1fad66" />
+<img width="1892" height="995" alt="captura" src="https://github.com/user-attachments/assets/0e15c030-b7d8-4f59-81a3-9b2c7a2c4a41" />
+
 
 La arquitectura propuesta para Zerbin se basa en un modelo cliente-servidor modular, ideal para las necesidades del proyecto. El cliente, representado por la app móvil en React Native, permite a los usuarios capturar imágenes y ubicación desde su dispositivo y enviarlas al servidor backend, desarrollado con FastAPI y expuesto a través de una API REST.
 
