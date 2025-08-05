@@ -40,35 +40,35 @@ Aunque esta sección se centra en el diagnóstico del problema, es importante se
 
 **Características:**
 
-•	Usa dispositivos móviles con iOS o Android.
-•	No requiere conocimientos técnicos avanzados.
-•	Busca facilidad de uso, respuesta rápida y confianza en el manejo de sus datos.
+Usa dispositivos móviles con iOS o Android.
+No requiere conocimientos técnicos avanzados.
+Busca facilidad de uso, respuesta rápida y confianza en el manejo de sus datos.
 
 -	**Administrador del sistema:** persona encargada de gestionar los reportes que se realizan y monitorear el funcionamiento general del sistema.
 
 **Características:**
 
-•	Accede al servidor a través de una interfaz sencilla.
-•	Gestiona logs, monitoreo y base de datos.
-•	Puede estar involucrado en la toma de decisiones operativas.
+Accede al servidor a través de una interfaz sencilla.
+Gestiona logs, monitoreo y base de datos.
+Puede estar involucrado en la toma de decisiones operativas.
 
 
 **2.	Sistemas de software y hardware que interactúan.**
 
 -	**Dispositivo Móvil del Usuario**
 
-        **Hardware:** teléfonos móviles con cámara, GPS y conexión a internet (4G/5G/Wi-Fi).
-        **Software:** sistema operativo (Android/iOS), app desarrollada en React Native.
+**Hardware:** teléfonos móviles con cámara, GPS y conexión a internet (4G/5G/Wi-Fi).
+**Software:** sistema operativo (Android/iOS), app desarrollada en React Native.
 
 
 -	**Servidor Backend**
 
-        **Hardware:** servidor físico o en la nube (AWS, Azure, GCP, etc.).
-        **Software:** backend en Python (Django/Flask/FastAPI), motor de base de datos (ej. PostgreSQL), servidor de archivos o almacenamiento de imágenes (S3, local o similar), API REST.
+**Hardware:** servidor físico o en la nube (AWS, Azure, GCP, etc.).
+**Software:** backend en Python (Django/Flask/FastAPI), motor de base de datos (ej. PostgreSQL), servidor de archivos o almacenamiento de imágenes (S3, local o similar), API REST.
 
 
 -	**Servicios Externos (opcional)**
 
-        **Servicios de mapas:** Google Maps, Mapbox u OpenStreetMap para ubicar puntos geográficos.
-        **Servicios de autenticación (si se requiere):** Firebase Auth, Auth0, OAuth, etc.
+**Servicios de mapas:** Google Maps, Mapbox u OpenStreetMap para ubicar puntos geográficos.
+**Servicios de autenticación (si se requiere):** Firebase Auth, Auth0, OAuth, etc.
 
