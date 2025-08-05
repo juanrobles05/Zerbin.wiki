@@ -19,12 +19,3 @@ Ante esta problemática, se evidencia la necesidad de adoptar soluciones que for
 
 Aunque esta sección se centra en el diagnóstico del problema, es importante señalar que la tecnología puede jugar un papel crucial en la detección, análisis y mitigación del impacto ambiental derivado de la mala disposición de basuras en Medellín.
 
-
-| Persona                         | Correo                        | Rol                        |
-|---------------------------------|-------------------------------|----------------------------|
-| Juan Diego Robles de la Ossa   | jdroblesl@eafit.edu.co        | Scrum Master               |
-| Yasir Enrique Blandon Varela   | yeblandonv@eafit.edu.co       | Arquitecto de Software     |
-| Santiago Palacio García        | spalaciog5@eafit.edu.co       | Tester                     |
-| Juan Pablo Rúa Cartagena       | jpruac@eafit.edu.co           | Experiencia de Usuario     |
-| Lorena Goez Ruiz               | lgoezr1@eafit.edu.co          | Desarrolladora de software |
-| Juan Manuel Montoya Arango     | jmmontoya5@eafit.edu.co       | Desarrollador de software  |
