@@ -2,8 +2,9 @@
 
 ## Descripción del problema y su solución software
 
+<p align="justify">
 A lo largo de los años, la ciudad de Medellín se ha enfrentado a un problema creciente relacionado con la disposición inadecuada de los residuos sólidos. Aunque se han implementado campañas de concientización ciudadana e incluso sanciones económicas para quienes incumplen la normatividad, la situación continúa agravándose. 
-
+</p>
 La acumulación de basuras en lugares no autorizados ha generado consecuencias serias como la obstrucción de sistemas de alcantarillado, el aumento de riesgos para la salud pública, la proliferación de vectores, y el deterioro estético del espacio urbano. Este problema no solo compromete la calidad de vida de los habitantes, sino también la sostenibilidad ambiental y la operatividad de los sistemas de recolección y disposición final.
 Según cifras recientes, Medellín produce diariamente entre 1.900 y 2.000 toneladas de residuos sólidos, los cuales son enviados al relleno sanitario La Pradera, ubicado en el municipio de Donmatías, al norte del Valle de Aburrá. Este sitio no solo recibe los desechos de Medellín, sino también de cerca de 40 municipios de Antioquia, acumulando un total regional que supera las 3.300 toneladas por día. Esta presión constante ha llevado a que La Pradera alcanzara su vida útil en abril del año 2024, situación que ha encendido las alarmas sobre la necesidad urgente de mejorar los procesos de gestión de residuos en la ciudad y en la región metropolitana.
 
