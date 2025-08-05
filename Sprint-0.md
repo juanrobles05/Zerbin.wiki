@@ -431,6 +431,8 @@ Asignar puntos o cupones a usuarios por reportes útiles.
 
 <img width="1892" height="995" alt="captura" src="https://github.com/user-attachments/assets/0e15c030-b7d8-4f59-81a3-9b2c7a2c4a41" />
 
+**Nota:** _Para una mejor visualización del diagrama_ - <https://www.canva.com/design/DAGvJqRvYns/aHey0XBB7sl84_tS4fyUNQ/edit?utm_content=DAGvJqRvYns&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton>
+
 
 La arquitectura propuesta para Zerbin se basa en un modelo cliente-servidor modular, ideal para las necesidades del proyecto. El cliente, representado por la app móvil en React Native, permite a los usuarios capturar imágenes y ubicación desde su dispositivo y enviarlas al servidor backend, desarrollado con FastAPI y expuesto a través de una API REST.
 
