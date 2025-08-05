@@ -193,5 +193,8 @@ Puede estar involucrado en la toma de decisiones operativas.
 
 ## Exploración de Antecedentes
 
+•	**Litterati:**
+
+URL: <https://www.litterati.org/>
 
 
