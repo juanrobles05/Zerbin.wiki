@@ -196,5 +196,11 @@ Puede estar involucrado en la toma de decisiones operativas.
 •	**Litterati:**
 
 URL: <https://www.litterati.org/>
+Pantallas: 
+
+<img width="458" height="198" alt="Imagen4" src="https://github.com/user-attachments/assets/3b475ab7-07ef-414f-83b9-16adcaffe226" />
+<img width="1050" height="486" alt="Imagen5" src="https://github.com/user-attachments/assets/b1ee2a02-3358-45d7-bbb0-092d089cad8e" />
+<img width="1050" height="351" alt="Imagen6" src="https://github.com/user-attachments/assets/1313560e-9929-4218-b1d6-4420ad213a6c" />
+
 
 
