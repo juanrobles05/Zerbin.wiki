@@ -137,12 +137,16 @@ Puede estar involucrado en la toma de decisiones operativas.
 
 -	**Fecha de reunión:** 02 de Agosto de 2025 a las 10:00 a.m.
 
--	**Participantes:**
+**- Participantes:**
 
 **Cliente:** Juan Gui Flórez G.
-Lorena Goez Ruiz 
-Santiago Palacios García 
-Juan Manuel Montoya Arango 
+
+Lorena Goez Ruiz
+ 
+Santiago Palacios García
+ 
+Juan Manuel Montoya Arango
+ 
 Juan Diego Robles de la Ossa
 
 -	**Modalidad:** Reunión virtual por Google meet
