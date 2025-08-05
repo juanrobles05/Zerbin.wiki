@@ -173,6 +173,25 @@ Puede estar involucrado en la toma de decisiones operativas.
 | Exploración de antecedentes| Comparación con otras apps similares.                             | Se revisaron apps como Litterati y TrashOut para identificar funcionalidades comunes y diferenciales. |
 
 
+**3.	Requisitos Funcionales Identificados**
+
+| ID   | Requisito Funcional                                                                 | Prioridad | Observaciones                                                                 |
+|------|--------------------------------------------------------------------------------------|-----------|-------------------------------------------------------------------------------|
+| RF1  | El sistema permite al usuario tomar fotos de los residuos con su dispositivo móvil  | ALTA      | Confirmado por el cliente                                                    |
+| RF2  | El sistema captura automáticamente la ubicación geográfica del usuario              | ALTA      | Puede usar GPS del dispositivo                                               |
+| RF3  | El sistema permite al usuario seleccionar manualmente una ubicación                 | MEDIA     | Útil cuando el usuario sube foto luego                                       |
+| RF4  | El sistema envía la información del residuo y ubicación a una base de datos         | ALTA      | Integración con la base de datos definida                                    |
+| RF5  | El sistema envía una notificación a los encargados de recoger el residuo            | MEDIA     | Dependerá de integración con entidades públicas                              |
+| RF6  | El sistema puede clasificar el tipo de residuo usando un modelo de IA               | ALTA      | Cliente interesado en automatizar el reconocimiento                          |
+| RF7  | El sistema debe dar prioridad a los residuos según variables como tipo, tamaño y ubicación | ALTA | Requiere lógica adicional en backend                                          |
+| RF8  | Se debe dar mayor prioridad a residuos de rápida descomposición                     | MEDIA     | Puede usar clasificación previa como input                                   |
+| RF9  | El sistema debe tener un sistema de recompensas (cupones, puntos, etc.)             | MEDIA     | Cliente quiere motivar la participación ciudadana                            |
+| RF10 | Se enviarán notificaciones push al usuario con avisos de recolección                | BAJA      | Opcional, pero mejora la experiencia                                          |
+| RF11 | El usuario puede ver un dashboard con todos sus reportes pasados                    | BAJA      | Puede ser una vista tipo historial simple                                    |
+| RF12 | El sistema permite subir fotos ya existentes y darles ubicación manual              | MEDIA     | Útil para reportes diferidos                                                 |
+| RF13 | El sistema permite reportar sin registro, pero sin acceder a recompensas            | BAJA      | Requiere lógica condicional según usuario                                    |
+
+## Exploración de Antecedentes
 
 
 
