@@ -72,3 +72,8 @@ Puede estar involucrado en la toma de decisiones operativas.
 **Servicios de mapas:** Google Maps, Mapbox u OpenStreetMap para ubicar puntos geográficos.
 **Servicios de autenticación (si se requiere):** Firebase Auth, Auth0, OAuth, etc.
 
+**3.	Diagrama de contexto**
+
+![Imagen1](https://github.com/user-attachments/assets/db951b2a-0f20-4ecc-a2c3-809acbaa0373)
+
+
