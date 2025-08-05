@@ -57,16 +57,18 @@ Aunque esta sección se centra en el diagnóstico del problema, es importante se
 
 -	**Dispositivo Móvil del Usuario**
 
-•	**Hardware:** teléfonos móviles con cámara, GPS y conexión a internet (4G/5G/Wi-Fi).
-•	**Software:** sistema operativo (Android/iOS), app desarrollada en React Native.
+        **Hardware:** teléfonos móviles con cámara, GPS y conexión a internet (4G/5G/Wi-Fi).
+        **Software:** sistema operativo (Android/iOS), app desarrollada en React Native.
+
 
 -	**Servidor Backend**
 
-•	**Hardware:** servidor físico o en la nube (AWS, Azure, GCP, etc.).
-•	**Software:** backend en Python (Django/Flask/FastAPI), motor de base de datos (ej. PostgreSQL), servidor de archivos o almacenamiento de imágenes (S3, local o similar), API REST.
+        **Hardware:** servidor físico o en la nube (AWS, Azure, GCP, etc.).
+        **Software:** backend en Python (Django/Flask/FastAPI), motor de base de datos (ej. PostgreSQL), servidor de archivos o almacenamiento de imágenes (S3, local o similar), API REST.
+
 
 -	**Servicios Externos (opcional)**
 
-•	**Servicios de mapas:** Google Maps, Mapbox u OpenStreetMap para ubicar puntos geográficos.
-•	**Servicios de autenticación (si se requiere):** Firebase Auth, Auth0, OAuth, etc.
+        **Servicios de mapas:** Google Maps, Mapbox u OpenStreetMap para ubicar puntos geográficos.
+        **Servicios de autenticación (si se requiere):** Firebase Auth, Auth0, OAuth, etc.
 
