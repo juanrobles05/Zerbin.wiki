@@ -84,11 +84,17 @@ Puede estar involucrado en la toma de decisiones operativas.
 **Paso a paso:**
 
 **1.**	Abre la aplicación móvil en su dispositivo.
+
 **2.**	Se le solicita permiso para acceder a la cámara y a la ubicación.
+
 **3.**	Toma una fotografía con la app (por ejemplo, escombros sobre un jardín).
+
 **4.**	La app obtiene automáticamente su ubicación usando el GPS.
+
 **5.**	El ciudadano confirma el envío.
+
 **6.**	La app envía la imagen y coordenadas al backend por medio de la API REST.
+
 **7.**	El usuario recibe una notificación o mensaje de confirmación.
 
 <img width="339" height="614" alt="Imagen2" src="https://github.com/user-attachments/assets/0c304f6c-108a-496b-877a-b8bc3d0bd87a" />
@@ -98,9 +104,13 @@ Puede estar involucrado en la toma de decisiones operativas.
 **Paso a paso:**
 
 **1.**	Ingresa al sistema del backend desde una interfaz sencilla.
+
 **2.**	Se autentica.
+
 **3.**	Consulta los registros enviados por los ciudadanos (imágenes + ubicación).
+
 **4.**	Puede visualizar estadísticas, descargar evidencias o revisar logs.
+
 **5.**	Realiza acciones de mantenimiento, revisión o exportación de datos.
 
 <img width="286" height="669" alt="Imagen3" src="https://github.com/user-attachments/assets/fd0c42ce-ebd3-4b82-ac1d-6b3ea82ce5d9" />
@@ -157,6 +167,10 @@ Puede estar involucrado en la toma de decisiones operativas.
 
 **2.	Técnicas de Elicitación Usadas**
 
+| Técnica                     | Descripción                                                       | Aplicación                                                                                      |
+|----------------------------|-------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
+| Entrevista                 | Reunión directa con el cliente para hacer preguntas clave y recoger ideas. | Se hizo una reunión virtual donde se conversó sobre funcionalidades esperadas de la app. Se tomaron notas en vivo. |
+| Exploración de antecedentes| Comparación con otras apps similares.                             | Se revisaron apps como Litterati y TrashOut para identificar funcionalidades comunes y diferenciales. |
 
 
 
