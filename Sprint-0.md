@@ -77,3 +77,55 @@ Puede estar involucrado en la toma de decisiones operativas.
 ![Imagen1](https://github.com/user-attachments/assets/db951b2a-0f20-4ecc-a2c3-809acbaa0373)
 
 
+## Descripción del proceso de interacción
+
+
+**Ciudadano**
+**Paso a paso:**
+
+**1.**	Abre la aplicación móvil en su dispositivo.
+**2.**	Se le solicita permiso para acceder a la cámara y a la ubicación.
+**3.**	Toma una fotografía con la app (por ejemplo, escombros sobre un jardín).
+**4.**	La app obtiene automáticamente su ubicación usando el GPS.
+**5.**	El ciudadano confirma el envío.
+**6.**	La app envía la imagen y coordenadas al backend por medio de la API REST.
+**7.**	El usuario recibe una notificación o mensaje de confirmación.
+
+<img width="339" height="614" alt="Imagen2" src="https://github.com/user-attachments/assets/0c304f6c-108a-496b-877a-b8bc3d0bd87a" />
+
+
+**Administrador**
+**Paso a paso:**
+
+**1.**	Ingresa al sistema del backend desde una interfaz sencilla.
+**2.**	Se autentica.
+**3.**	Consulta los registros enviados por los ciudadanos (imágenes + ubicación).
+**4.**	Puede visualizar estadísticas, descargar evidencias o revisar logs.
+**5.**	Realiza acciones de mantenimiento, revisión o exportación de datos.
+
+<img width="286" height="669" alt="Imagen3" src="https://github.com/user-attachments/assets/fd0c42ce-ebd3-4b82-ac1d-6b3ea82ce5d9" />
+
+## Glosario de términos
+
+- **Aplicación móvil multiplataforma:** aplicación que puede ejecutarse en múltiples sistemas operativos móviles (Android, iOS) utilizando un único código base. En este caso, se desarrolla con React Native.
+
+- **React Native:** framework de JavaScript desarrollado por Meta para crear aplicaciones móviles multiplataforma. Permite escribir una sola base de código que se ejecuta tanto en Android como en iOS, accediendo a funcionalidades nativas del dispositivo como cámara y GPS.
+
+- **Backend en Python:** parte del sistema que opera en el servidor. Gestiona la lógica de negocio, almacenamiento de datos y manejo de solicitudes provenientes de la aplicación. Se desarrolla usando un framework de Python como Django, Flask o FastAPI.
+
+- **Captura de imágenes:** funcionalidad de la app que permite al usuario tomar una fotografía usando la cámara del dispositivo. Esta imagen será enviada al servidor para su almacenamiento o procesamiento.
+
+- **Geolocalización:** proceso mediante el cual se obtiene la ubicación geográfica (latitud y longitud) del dispositivo móvil del usuario, utilizando sensores como el GPS. Permite registrar el lugar donde fue tomada la fotografía.
+
+- **API REST:** estilo de arquitectura para el diseño de servicios web. Permite que la app móvil se comunique con el backend mediante solicitudes HTTP (GET, POST, etc.) para enviar o recibir datos.
+
+- **Permisos del sistema:** autorizaciones solicitadas al usuario por parte de la aplicación para acceder a recursos sensibles del dispositivo, como la cámara, la ubicación o el almacenamiento.
+
+- **Administrador del sistema:** persona encargada de supervisar, mantener y gestionar la plataforma desde el backend. Tiene acceso a los datos enviados por los usuarios y puede analizarlos o exportarlos.
+
+- **Servidor:** computadora o instancia en la nube donde se aloja el backend. Recibe datos desde la app móvil, los procesa y los almacena, y responde a las solicitudes del usuario o administrador.
+
+- **Base de datos:** sistema que almacena estructuradamente la información enviada por los usuarios, como las imágenes capturadas, coordenadas GPS, fechas y demás datos relevantes.
+
+- **Comunicación cliente-servidor:** modelo en el que la app móvil (cliente) envía solicitudes al backend (servidor) para guardar o consultar información. El backend procesa estas solicitudes y devuelve respuestas.
+
