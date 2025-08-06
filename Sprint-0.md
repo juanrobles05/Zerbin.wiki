@@ -189,7 +189,13 @@ Puede estar involucrado en la toma de decisiones operativas.
 | RF10 | Se enviarán notificaciones push al usuario con avisos de recolección                | BAJA      | Opcional, pero mejora la experiencia                                          |
 | RF11 | El usuario puede ver un dashboard con todos sus reportes pasados                    | BAJA      | Puede ser una vista tipo historial simple                                    |
 | RF12 | El sistema permite subir fotos ya existentes y darles ubicación manual              | MEDIA     | Útil para reportes diferidos                                                 |
-| RF13 | El sistema permite reportar sin registro, pero sin acceder a recompensas            | BAJA      | Requiere lógica condicional según usuario                                    |
+| RF13 | El sistema permite reportar sin registro, pero sin acceder a recompensas            | BAJA      | Requiere lógica condicional según usuario                                    | RF14  | El usuario puede capturar múltiples fotos para un mismo reporte                    | MEDIA     | Mejora el contexto visual del residuo                                        |
+| RF15  | El usuario puede editar un reporte que haya enviado previamente                    | MEDIA     | Útil para corregir errores o añadir info                                     |
+| RF16  | El usuario puede cambiar manualmente la clasificación sugerida por el sistema      | MEDIA     | Importante para corregir errores de la IA                                    |
+| RF17  | El usuario puede ver estadísticas personales sobre su impacto y participación      | MEDIA     | Motiva la continuidad del uso de la app                                      |
+| RF18  | El sistema permite canjear puntos por recompensas del catálogo disponible          | MEDIA     | Requiere validación de stock y lógica de canje                               |
+| RF19  | El usuario recibe actualizaciones sobre el estado del reporte de recolección       | MEDIA     | Aporta trazabilidad y mejora la confianza                                    |
+| RF20  | El sistema debe permitir el inicio de sesión y registro de usuarios                | ALTA      | Necesario para funcionalidades personalizadas                                |
 
 ## Exploración de Antecedentes
 
