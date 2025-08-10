@@ -469,18 +469,6 @@ El servidor se encarga de validar y procesar los datos, coordinar la base de dat
 | Infraestructura         | AWS / Google Cloud / Railway / Vercel         | Despliegue del backend, frontend y servicios auxiliares.                   |
 
 
-# Conclusión 
-
-El desarrollo del proyecto Zerbin ha permitido consolidar una propuesta tecnológica que busca abordar una de las problemáticas ambientales y urbanas más persistentes en la ciudad de Medellín: la presencia de residuos mal dispuestos en espacios públicos. Esta problemática, que afecta no solo la estética de la ciudad sino también la salud pública y el funcionamiento adecuado de su infraestructura (como los sistemas de alcantarillado), exige soluciones que trasciendan las campañas tradicionales para frenar este fenómeno. En este contexto, Zerbin surge como una herramienta que integra la tecnología, la participación ciudadana y la gestión urbana en una sola plataforma, con el propósito de generar un impacto positivo y medible en la calidad del entorno urbano.
-
-El proceso de diseño y análisis arquitectónico del sistema ha permitido identificar los elementos fundamentales que darán soporte al correcto funcionamiento del software. Cada componente definido responde a necesidades específicas, desde la facilidad de uso para el ciudadano común hasta la capacidad del sistema para procesar y analizar grandes volúmenes de datos en tiempo real. La arquitectura del sistema modular, escalable y segura ha sido diseñada cuidadosamente para asegurar un desarrollo eficiente, una operación confiable y una evolución futura del producto. 
-
-La elección de tecnologías modernas y ampliamente soportadas como React Native, FastAPI, PostgreSQL, Firebase y servicios de mapas como Google Maps o Mapbox, no solo garantiza la viabilidad técnica del proyecto, sino que también permite una integración eficiente entre todos los módulos. Además, estas herramientas ofrecen un ecosistema flexible que facilitará futuras actualizaciones del sistema, tales como la visualización avanzada de zonas críticas, y la gamificación mediante recompensas.
-
-Más allá de su estructura técnica, Zerbin representa una visión de ciudad inteligente, donde la tecnología se convierte en una conexión entre el ciudadano y la administración pública para fomentar una cultura de corresponsabilidad ambiental. Al empoderar a los usuarios con una herramienta intuitiva y efectiva, se promueve un cambio en los hábitos cotidianos y se construye una red de vigilancia ciudadana que puede transformar progresivamente la forma en que se maneja el espacio urbano.
-
-En conclusión, este proyecto no solo cumple con los requerimientos académicos del curso integrando conocimientos de diseño de software, arquitectura de sistemas, usabilidad y gestión de proyectos, sino que también plantea una solución con alto potencial de impacto real. Zerbin demuestra que la tecnología, cuando se orienta correctamente, puede convertirse en una gran herramienta de transformación social, ambiental y cultural.
-
 # Sección 5. Diseño de Interfaces
 
 <img width="368" height="910" alt="Imagen1" src="https://github.com/user-attachments/assets/8d4f6474-4765-479a-9529-b183a9577c72" />
@@ -503,4 +491,30 @@ En conclusión, este proyecto no solo cumple con los requerimientos académicos 
 
 <img width="361" height="972" alt="Imagen8" src="https://github.com/user-attachments/assets/795e61de-c13d-4f71-88fa-0ef256e936db" />
 
-l
+# Conclusión 
+
+El desarrollo del proyecto Zerbin ha permitido consolidar una propuesta tecnológica que busca abordar una de las problemáticas ambientales y urbanas más persistentes en la ciudad de Medellín: la presencia de residuos mal dispuestos en espacios públicos. Esta problemática, que afecta no solo la estética de la ciudad sino también la salud pública y el funcionamiento adecuado de su infraestructura (como los sistemas de alcantarillado), exige soluciones que trasciendan las campañas tradicionales para frenar este fenómeno. En este contexto, Zerbin surge como una herramienta que integra la tecnología, la participación ciudadana y la gestión urbana en una sola plataforma, con el propósito de generar un impacto positivo y medible en la calidad del entorno urbano.
+
+El proceso de diseño y análisis arquitectónico del sistema ha permitido identificar los elementos fundamentales que darán soporte al correcto funcionamiento del software. Cada componente definido responde a necesidades específicas, desde la facilidad de uso para el ciudadano común hasta la capacidad del sistema para procesar y analizar grandes volúmenes de datos en tiempo real. La arquitectura del sistema modular, escalable y segura ha sido diseñada cuidadosamente para asegurar un desarrollo eficiente, una operación confiable y una evolución futura del producto. 
+
+La elección de tecnologías modernas y ampliamente soportadas como React Native, FastAPI, PostgreSQL, Firebase y servicios de mapas como Google Maps o Mapbox, no solo garantiza la viabilidad técnica del proyecto, sino que también permite una integración eficiente entre todos los módulos. Además, estas herramientas ofrecen un ecosistema flexible que facilitará futuras actualizaciones del sistema, tales como la visualización avanzada de zonas críticas, y la gamificación mediante recompensas.
+
+Más allá de su estructura técnica, Zerbin representa una visión de ciudad inteligente, donde la tecnología se convierte en una conexión entre el ciudadano y la administración pública para fomentar una cultura de corresponsabilidad ambiental. Al empoderar a los usuarios con una herramienta intuitiva y efectiva, se promueve un cambio en los hábitos cotidianos y se construye una red de vigilancia ciudadana que puede transformar progresivamente la forma en que se maneja el espacio urbano.
+
+En conclusión, este proyecto no solo cumple con los requerimientos académicos del curso integrando conocimientos de diseño de software, arquitectura de sistemas, usabilidad y gestión de proyectos, sino que también plantea una solución con alto potencial de impacto real. Zerbin demuestra que la tecnología, cuando se orienta correctamente, puede convertirse en una gran herramienta de transformación social, ambiental y cultural.
+
+# Referencias
+
+Concejo de Medellín. (2023, 10 de octubre). El relleno sanitario La Pradera busca extender su vida útil con la construcción del vaso La Piñuela. <https://www.concejodemedellin.gov.co/blog/2023/10/10/el-relleno-sanitario-la-pradera-busca-extender-su-vida-util-con-la-construccion-del-vaso-la-pinuela/>
+
+Telemedellín. (2024, 17 de mayo). Municipios llegaron a un acuerdo para manejar la carga de residuos en el relleno La Pradera. <https://telemedellin.tv/municipios-acuerdo-carga-relleno-la-pradera/694906//>
+
+Unimedios Medellín – Universidad Nacional de Colombia. (2024, 15 de abril). El relleno sanitario La Pradera alcanzó su vida útil. <https://unimedios.medellin.unal.edu.co/bitacora/1345/>
+
+El Colombiano. (2021, 26 de abril). Medellín es la ciudad que menos residuos produce. <https://www.elcolombiano.com/antioquia/medellin-es-la-ciudad-que-menos-residuos-produce-YE1431760/>
+
+ACI Medellín. (2021, noviembre). Ruta Recicla – Medellín. <https://www.acimedellin.org/wp-content/uploads/2021/11/ruta-recicla.pdf/>
+
+El Colombiano. (2024, 18 de julio). Basura: 29.000 toneladas no llegan a La Pradera este año, ¿dónde están?. <https://www.elcolombiano.com/medellin/basura-29000-toneladas-no-llegan-a-la-pradera-este-ano-donde-estan-OD25519575/>
+
+IFM Noticias. (2024, 22 de julio). Medellín avanza en la gestión integral de residuos sólidos: más de 29.000 toneladas recuperadas en 2024. <https://ifmnoticias.com/medellin-avanza-en-la-gestion-integral-de-residuos-solidos-mas-de-29-000-toneladas-recuperadas-en-2024//>
