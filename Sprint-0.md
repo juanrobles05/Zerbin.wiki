@@ -481,4 +481,24 @@ Más allá de su estructura técnica, Zerbin representa una visión de ciudad in
 
 En conclusión, este proyecto no solo cumple con los requerimientos académicos del curso integrando conocimientos de diseño de software, arquitectura de sistemas, usabilidad y gestión de proyectos, sino que también plantea una solución con alto potencial de impacto real. Zerbin demuestra que la tecnología, cuando se orienta correctamente, puede convertirse en una gran herramienta de transformación social, ambiental y cultural.
 
+# Sección 5. Diseño de Interfaces
 
+<img width="368" height="910" alt="Imagen1" src="https://github.com/user-attachments/assets/8d4f6474-4765-479a-9529-b183a9577c72" />
+
+<img width="374" height="908" alt="Imagen2" src="https://github.com/user-attachments/assets/98acbcca-23ce-4a1d-858b-084a883f4520" />
+
+<img width="364" height="948" alt="Imagen3" src="https://github.com/user-attachments/assets/fd85b608-34a0-4c84-acd1-b485422a3ae4" />
+
+<img width="382" height="950" alt="Imagen4" src="https://github.com/user-attachments/assets/e17ab83b-1f5f-4626-bc09-fd984c76ca64" />
+
+<img width="364" height="958" alt="Imagen9" src="https://github.com/user-attachments/assets/a95aa9be-6b46-4ee3-bc9d-cc706cc5d322" />
+
+<img width="369" height="966" alt="Imagen10" src="https://github.com/user-attachments/assets/f3d755f9-b1d0-46b5-850f-fd861d88a7d2" />
+
+<img width="369" height="969" alt="Imagen5" src="https://github.com/user-attachments/assets/13d0bd3e-1eb9-4c93-b1e5-39837f71b921" />
+
+<img width="359" height="969" alt="Imagen6" src="https://github.com/user-attachments/assets/8373fd50-a852-4c7f-9055-2c61b7c82ff7" />
+
+<img width="368" height="975" alt="Imagen7" src="https://github.com/user-attachments/assets/6568b71d-6735-415a-91f2-4197ce17e863" />
+
+<img width="361" height="972" alt="Imagen8" src="https://github.com/user-attachments/assets/795e61de-c13d-4f71-88fa-0ef256e936db" />
