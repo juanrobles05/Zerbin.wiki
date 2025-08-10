@@ -235,7 +235,8 @@ Pantallas:
 
 ## Story mapping
 
-<img width="1352" height="748" alt="User Story Mapping" src="https://github.com/user-attachments/assets/93543b50-9094-44ee-8ad4-2eb454e35932" />
+<img width="1352" height="793" alt="vivi" src="https://github.com/user-attachments/assets/141619b1-f72d-4863-aaf5-122a81dd6fb4" />
+
 
 ## Backlog
 
