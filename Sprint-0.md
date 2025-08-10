@@ -502,3 +502,5 @@ En conclusión, este proyecto no solo cumple con los requerimientos académicos 
 <img width="368" height="975" alt="Imagen7" src="https://github.com/user-attachments/assets/6568b71d-6735-415a-91f2-4197ce17e863" />
 
 <img width="361" height="972" alt="Imagen8" src="https://github.com/user-attachments/assets/795e61de-c13d-4f71-88fa-0ef256e936db" />
+
+l
