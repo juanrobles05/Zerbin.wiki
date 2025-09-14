@@ -6,7 +6,7 @@ Bienvenido a la Wiki del proyecto **Zerbin**.
 
 ## Índice Rápido
 
-- [¿Qué es Zerbin?](Sprints/Sprint0.md#sección-1-generalidades-del-proyecto)
+- [¿Qué es Zerbin?](Sprint0.md#sección-1-generalidades-del-proyecto)
 - [Sprint 0: Generalidades y visión](Sprints/Sprint0.md)
 - [Sprint 1](Sprints/Sprint1.md)
 - [Sprint 2](Sprints/Sprint2.md)
