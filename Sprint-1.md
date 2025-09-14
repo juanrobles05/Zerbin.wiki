@@ -294,8 +294,11 @@ El desarrollo de Zerbin se ha planificado bajo una metodología ágil basada en 
 El primer Sprint, con una duración de 4 semanas, se enfocó en la implementación de las funcionalidades básicas que componen el primer MVP (Producto Mínimo Viable). Durante este periodo, se trabajó en paralelo en cuatro Historias de Usuario clave:
 
 •	Captura de fotografías desde la aplicación móvil.
+
 •	Envío de reportes con los datos recopilados al sistema backend.
+
 •	Clasificación automática de residuos mediante un modelo de IA básico.
+
 •	Captura automática de la ubicación GPS del usuario.
 
 
