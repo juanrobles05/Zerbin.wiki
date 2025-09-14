@@ -1,4 +1,4 @@
-# Primera versión del Plan de Negocio
+# 1. Primera versión del Plan de Negocio
 # Sección 1. Resumen Ejecutivo
 
 ## Descripción del Negocio
@@ -372,7 +372,7 @@ Estos recursos tecnológicos son esenciales para garantizar que la aplicación f
 Estos recursos permiten organizar el trabajo colaborativo, validar el producto en condiciones reales y asegurar que el resultado final cumpla con los estándares de calidad esperados.
 
 
-# Desarrollo de código
+# 2. Desarrollo de código
 
 # Desarrollo Sprint1
 
@@ -422,3 +422,27 @@ Actualmente, el repositorio contiene todo el código correspondiente al MVP1 del
 
 Gracias a esta planificación técnica, el proyecto alcanzó un MVP funcional, replicable y escalable, que puede ser ejecutado fácilmente por cualquier miembro del equipo u otros colaboradores, garantizando la continuidad y evolución ordenada del desarrollo.
 
+# 3. Diseño de casos de Pruebas Funcionales
+
+# 4. Checklist Calidad del Software
+
+## Estándares de nombramiento
+
+## Estrategia de Branching Usada
+
+Para el desarrollo colaborativo de Zerbin, el equipo adoptó una estrategia de branching en Git, con el fin de permitir que cada integrante pudiera trabajar de manera independiente sobre su Historia de Usuario (HU) asignada, evitando conflictos de código y asegurando un flujo de integración ordenado.
+La estructura del repositorio en GitHub se organizó en cuatro ramas principales:
+
+**•	main:** Rama base del proyecto. Aquí se centraliza el código más estable y consolidado. Fue utilizada principalmente por Juan Pablo Rúa, quien desarrolló la HU relacionada con tomar fotografías de los residuos directamente desde la cámara de la aplicación.
+
+**•	robles:** Rama utilizada por Juan Diego Robles, en conjunto con Yasir Enrique Blandón, para el desarrollo de la HU de enviar reportes al sistema. En esta rama se integraron las funcionalidades de envío de datos, conexión con el backend y almacenamiento inicial de reportes.
+
+**•	Palacio:** Rama en la que trabajó Santiago Palacio, desarrollando la HU que permite obtener automáticamente la localización GPS del usuario para asociarla a cada reporte enviado.
+
+**•	ai-waste-classification-issue-8:** Rama utilizada por Juan Manuel Montoya junto con Lorena Góez, quienes se encargaron de implementar la HU de clasificación de residuos mediante inteligencia artificial (IA), entrenando un modelo inicial y conectándolo con el backend.
+
+Cada integrante trabajó en su respectiva rama de forma aislada, y cuando completaba su funcionalidad realizaba un pull request hacia la rama main, donde el equipo revisaba y aprobaba los cambios antes de integrarlos.
+
+Este proceso permitió combinar de forma progresiva los avances de cada HU y construir así el primer MVP funcional del proyecto, garantizando un desarrollo colaborativo, trazable y controlado.
+
+Gracias a esta estrategia, el equipo logró mantener un flujo de trabajo claro, reduciendo errores y conflictos de código, y facilitando la coordinación entre las diferentes partes del sistema.
