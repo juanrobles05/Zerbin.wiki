@@ -11,7 +11,7 @@ Bienvenido a la Wiki del proyecto **Zerbin**.
 - [Sprint 1](Sprints/Sprint1.md)
 - [Sprint 2](Sprints/Sprint2.md)
 - [Sprint 3](Sprints/Sprint3.md)
-- [Instalación y uso](Instalacion.md)
+- [Instalación y uso](https://github.com/juanrobles05/Zerbin?tab=readme-ov-file#zerbin)
 - [FAQ](FAQ.md)
 
 ---
