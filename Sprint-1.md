@@ -1,4 +1,4 @@
-# 1. Primera versión del Plan de Negocio
+# Primera versión del Plan de Negocio
 # Sección 1. Resumen Ejecutivo
 
 ## Descripción del Negocio
