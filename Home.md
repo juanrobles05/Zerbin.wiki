@@ -18,7 +18,7 @@ Bienvenido a la Wiki del proyecto **Zerbin**.
 
 ### Equipo
 
-- Juan Diego Robles de la Ossa (Scrum Master)
+- Juan Diego Robles de la Ossa (Scrum Master)(https://github.com/juanrobles05)
 - Yasir Enrique Blandon Varela (Arquitecto de Software)
 - Santiago Palacio García (Tester)
 - Juan Pablo Rúa Cartagena (Diseñador de producto / UX)
