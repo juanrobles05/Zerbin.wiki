@@ -19,11 +19,11 @@ Bienvenido a la Wiki del proyecto **Zerbin**.
 ### Equipo
 
 - Juan Diego Robles de la Ossa (Scrum Master)(https://github.com/juanrobles05)
-- Yasir Enrique Blandon Varela (Arquitecto de Software)
-- Santiago Palacio García (Tester)
-- Juan Pablo Rúa Cartagena (Diseñador de producto / UX)
-- Lorena Goez Ruiz (Desarrolladora de software)
-- Juan Manuel Montoya Arango (Desarrollador de software)
+- Yasir Enrique Blandon Varela (Arquitecto de Software)(https://github.com/Yblandonv)
+- Santiago Palacio García (Tester)(https://github.com/ThePalace-EAFIT)
+- Juan Pablo Rúa Cartagena (Diseñador de producto / UX)(https://github.com/jotaPe-dv)
+- [Lorena Goez Ruiz (Desarrolladora de software)](https://github.com/lgoezr)
+- Juan Manuel Montoya Arango (Desarrollador de software)(
 
 ---
 
