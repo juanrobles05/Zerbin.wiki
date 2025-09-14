@@ -441,8 +441,4 @@ La estructura del repositorio en GitHub se organizó en cuatro ramas principales
 
 **•	ai-waste-classification-issue-8:** Rama utilizada por Juan Manuel Montoya junto con Lorena Góez, quienes se encargaron de implementar la HU de clasificación de residuos mediante inteligencia artificial (IA), entrenando un modelo inicial y conectándolo con el backend.
 
-Cada integrante trabajó en su respectiva rama de forma aislada, y cuando completaba su funcionalidad realizaba un pull request hacia la rama main, donde el equipo revisaba y aprobaba los cambios antes de integrarlos.
-
-Este proceso permitió combinar de forma progresiva los avances de cada HU y construir así el primer MVP funcional del proyecto, garantizando un desarrollo colaborativo, trazable y controlado.
-
-Gracias a esta estrategia, el equipo logró mantener un flujo de trabajo claro, reduciendo errores y conflictos de código, y facilitando la coordinación entre las diferentes partes del sistema.
+Cada integrante trabajó en su respectiva rama de forma aislada, y cuando completaba su funcionalidad realizaba un pull request hacia la rama main, donde el equipo revisaba y aprobaba los cambios antes de integrarlos. Este proceso permitió combinar de forma progresiva los avances de cada HU y construir así el primer MVP funcional del proyecto, garantizando un desarrollo colaborativo, trazable y controlado. Gracias a esta estrategia, el equipo logró mantener un flujo de trabajo claro, reduciendo errores y conflictos de código, y facilitando la coordinación entre las diferentes partes del sistema.
