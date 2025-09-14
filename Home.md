@@ -12,9 +12,6 @@ Bienvenido a la Wiki del proyecto **Zerbin**.
 - [Sprint 2](Sprints/Sprint2.md)
 - [Sprint 3](Sprints/Sprint3.md)
 - [Instalación y uso](Instalacion.md)
-- [Manual de Usuario](ManualUsuario.md)
-- [Arquitectura y tecnologías](Arquitectura.md)
-- [Contribuir al proyecto](Contribuir.md)
 - [FAQ](FAQ.md)
 
 ---
@@ -30,4 +27,4 @@ Bienvenido a la Wiki del proyecto **Zerbin**.
 
 ---
 
-Explora cada sección para conocer el avance por sprints, la visión del proyecto, la arquitectura y cómo puedes aportar.
+Explora cada sección para conocer el avance por sprints, la visión del proyecto y la arquitectura.
