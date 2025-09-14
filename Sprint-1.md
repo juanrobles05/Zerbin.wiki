@@ -126,7 +126,7 @@ La segmentación se realizó en función de criterios demográficos, geográfico
 
 **Perfil:** Organismos como la Alcaldía de Medellín, Área Metropolitana del Valle de Aburrá y empresas operadoras de recolección como EMVARIAS.
 
-**Necesidades: **Disponer de información georreferenciada y actualizada sobre los puntos de acumulación de basura para priorizar acciones de limpieza, optimizar recursos logísticos y mejorar los indicadores de gestión ambiental.
+**Necesidades: ** Disponer de información georreferenciada y actualizada sobre los puntos de acumulación de basura para priorizar acciones de limpieza, optimizar recursos logísticos y mejorar los indicadores de gestión ambiental.
 
 **3.	Empresas privadas de reciclaje y economía circular**
 
