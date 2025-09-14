@@ -316,9 +316,10 @@ Para asegurar un avance ordenado y verificable en el desarrollo de Zerbin, se ha
 
 **•	Pruebas piloto controladas (Sprint 2):** Lanzamiento de una versión funcional para un grupo reducido de usuarios, con el fin de evaluar la usabilidad, el rendimiento del sistema y la precisión del clasificador de residuos. Los resultados permitirán realizar mejoras antes del despliegue a mayor escala.
 
+**•	Implementación del sistema de recompensas (Sprint 2):** Activación de un sistema de incentivos (puntos, cupones, reconocimientos) para aumentar el compromiso y la participación de los ciudadanos.
+
 **•	Integración con entidades de aseo (Sprint 3):** Desarrollo del panel de administración web y conexión directa con las entidades encargadas de la recolección de residuos. Este hito marca el paso de un prototipo a una solución operativa en el contexto real de Medellín.
 
-**•	Implementación del sistema de recompensas (Sprint 2):** Activación de un sistema de incentivos (puntos, cupones, reconocimientos) para aumentar el compromiso y la participación de los ciudadanos.
 
 Cada hito está pensado para medir el progreso de forma objetiva y comprobable, además de mantener a todo el equipo alineado con los objetivos generales del proyecto. Alcanzar estos hitos no solo valida el avance técnico, sino también el impacto social que Zerbin busca generar en el entorno urbano.
 
@@ -369,4 +370,55 @@ Estos recursos tecnológicos son esenciales para garantizar que la aplicación f
 **•	Entornos de prueba en la nube:** para realizar test de carga, escalabilidad y rendimiento.
 
 Estos recursos permiten organizar el trabajo colaborativo, validar el producto en condiciones reales y asegurar que el resultado final cumpla con los estándares de calidad esperados.
+
+
+# Desarrollo de código
+
+# Desarrollo Sprint1
+
+## Cumplimiento funcional
+
+Durante el desarrollo del Sprint 1, el equipo logró implementar de manera satisfactoria todas las historias de usuario planificadas para el primer MVP, cumpliendo con los objetivos establecidos para esta etapa inicial del proyecto.
+
+Las funcionalidades desarrolladas incluyen:
+
+•	Captura de fotografías desde la cámara del dispositivo móvil directamente en la aplicación.
+
+•	Envío de reportes completos al sistema backend, incluyendo imagen, descripción y otros metadatos.
+
+•	Clasificación automática de residuos mediante un modelo de inteligencia artificial inicial, que permite identificar el tipo de residuo reportado.
+
+•	Captura automática de la ubicación GPS del dispositivo al momento de generar un reporte.
+
+Cada una de estas funcionalidades fue integrada y probada en conjunto, logrando construir un Producto Mínimo Viable funcional y estable, que sienta las bases para los siguientes sprints del proyecto. Este cumplimiento demuestra que el equipo logró traducir con éxito los requisitos funcionales en componentes operativos, validando la viabilidad técnica de la solución propuesta por Zerbin.
+
+## Gestión Técnica del Desarrollo
+
+La gestión técnica del desarrollo de Zerbin se llevó a cabo de manera planificada y colaborativa, haciendo un uso adecuado y estratégico de las herramientas modernas de control de versiones y gestión de proyectos, fundamentales para coordinar el trabajo de varios integrantes de forma simultánea.
+
+Todo el código fuente está alojado en un repositorio central en GitHub, utilizando Git como sistema de control de versiones para mantener un historial completo y ordenado de los cambios realizados durante el desarrollo. Desde el inicio, se estableció una estructura de ramas clara: cada integrante trabajaba en una rama propia asociada a la Historia de Usuario (HU) asignada, desarrollando allí sus funcionalidades de forma aislada para evitar conflictos en el código.
+
+Una vez completadas las tareas individuales, se realizaban pull requests hacia la rama de desarrollo principal, donde otros miembros del equipo revisaban el código y validaban su correcto funcionamiento antes de aprobar la integración. Esta dinámica garantizó un flujo de trabajo seguro, trazable y controlado, evitando errores por sobrescritura y manteniendo la calidad del proyecto.
+
+Además del control de versiones, se emplearon múltiples herramientas integradas en GitHub para gestionar y coordinar el trabajo:
+
+**•	Project Board:** para organizar el backlog y asignar tareas a cada integrante.
+
+**•	Issues:** para registrar incidencias, bugs o mejoras necesarias durante el desarrollo.
+
+**•	Pull request reviews:** para revisar y aprobar cambios antes de integrarlos a la rama principal.
+
+**•	Wiki y documentación del repositorio:** donde se dejó constancia de los requerimientos, instrucciones de instalación, configuración del entorno virtual y dependencias necesarias.
+
+Actualmente, el repositorio contiene todo el código correspondiente al MVP1 del proyecto, con una estructura organizada que incluye:
+
+•	La aplicación móvil desarrollada con React Native.
+
+•	El backend construido con FastAPI en Python, junto con sus endpoints funcionales.
+
+•	Las configuraciones de entornos virtuales, archivos de dependencias y scripts necesarios para desplegar y ejecutar el sistema.
+
+•	Los primeros modelos de IA integrados para la clasificación básica de residuos.
+
+Gracias a esta planificación técnica, el proyecto alcanzó un MVP funcional, replicable y escalable, que puede ser ejecutado fácilmente por cualquier miembro del equipo u otros colaboradores, garantizando la continuidad y evolución ordenada del desarrollo.
 
