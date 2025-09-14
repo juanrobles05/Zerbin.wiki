@@ -428,6 +428,36 @@ Gracias a esta planificación técnica, el proyecto alcanzó un MVP funcional, r
 
 ## Estándares de nombramiento
 
+## Análisis estático de código
+
+Como parte de las estrategias para asegurar la calidad y mantenibilidad del código en el proyecto Zerbin, se ha planeado implementar Pylint como herramienta de análisis estático de código en el desarrollo del backend construido con FastAPI en Python.
+
+El objetivo de esta integración es establecer un mecanismo de revisión automática que permita detectar errores y malas prácticas de forma temprana, antes de ejecutar el sistema, favoreciendo así un desarrollo más ordenado, seguro y eficiente.
+
+Pylint analizará los archivos de código para identificar aspectos como:
+
+* Errores de sintaxis o uso de variables no definidas.
+
+* Código innecesario, duplicado o de difícil mantenimiento.
+
+* Incumplimiento de las convenciones de estilo recomendadas en PEP 8 (espaciados, nombres de variables, estructura de funciones, etc.).
+
+* Posibles vulnerabilidades o patrones de diseño deficientes que puedan comprometer la estabilidad futura del sistema.
+
+La idea es integrar Pylint dentro del flujo de trabajo del repositorio en GitHub, de modo que los desarrolladores puedan ejecutar el análisis antes de realizar cada pull request, garantizando que el código que se va a integrar cumpla con estándares mínimos de calidad.
+
+Esta medida aportará beneficios importantes, como:
+
+* Reducir el tiempo de depuración y pruebas manuales.
+
+* Mantener un estilo de codificación unificado entre todos los integrantes del equipo.
+
+* Facilitar el mantenimiento y escalabilidad del sistema a medida que se incorporen nuevas funcionalidades en los siguientes sprints.
+
+Con esta planeación, el equipo busca establecer una cultura de calidad de software desde las primeras etapas del proyecto, asegurando que el crecimiento del sistema se dé sobre una base técnica sólida y confiable.
+
+## Extra
+
 **Estrategia de Branching Usada**
 
 Para el desarrollo colaborativo de Zerbin, el equipo adoptó una estrategia de branching en Git, con el fin de permitir que cada integrante pudiera trabajar de manera independiente sobre su Historia de Usuario (HU) asignada, evitando conflictos de código y asegurando un flujo de integración ordenado.
