@@ -209,3 +209,161 @@ Este análisis evidencia que, si bien existen aplicaciones que abordan la proble
 
 
 
+# Sección 4. Producto o servicio
+
+## Descripción del Producto / Servicio
+
+Zerbin es una aplicación móvil diseñada para mejorar la gestión de residuos en Medellín a través de la participación ciudadana y el uso de tecnología. Su propósito principal es permitir que cualquier ciudadano pueda reportar de forma rápida y sencilla puntos críticos de acumulación de basura en el espacio público, para que las entidades competentes puedan actuar de manera oportuna.
+
+En esta primera etapa de desarrollo (Sprint 1), se han priorizado las funcionalidades esenciales que sientan las bases del sistema:
+
+**•	Geolocalización automática:** al momento de generar un reporte, la aplicación captura automáticamente la ubicación GPS del dispositivo del usuario, garantizando precisión en la localización del punto de acumulación de residuos.
+
+**•	Captura de fotografías en tiempo real:** los usuarios pueden tomar fotos desde la cámara de su dispositivo móvil directamente en la app, lo que 
+
+**•	Envío de reportes al sistema:** toda la información recopilada (imagen, ubicación, descripción) se envía al backend del sistema, donde queda almacenada en la base de datos para su procesamiento posterior y consulta por parte de las autoridades y administradores.
+
+**•	Clasificación de residuos con IA:** el sistema incluye un módulo inicial de inteligencia artificial que analiza las imágenes enviadas para identificar el tipo de residuo (plástico, orgánico, vidrio, etc.), lo que permite priorizar su recolección según el nivel de riesgo o descomposición.
+
+Estos elementos no solo definen el funcionamiento básico de Zerbin, sino que también aportan beneficios directos al usuario y a la ciudad.
+El ciudadano gana una herramienta sencilla para contribuir activamente al cuidado del entorno urbano, mientras que las entidades obtienen datos georreferenciados y clasificados que facilitan la planificación y ejecución de operativos de limpieza y recolección, reduciendo tiempos de respuesta y mejorando la eficiencia en la gestión de residuos.
+
+## Propuesta de Valor
+
+Zerbin ofrece una propuesta de valor única al integrar en una sola plataforma la denuncia ciudadana, la tecnología de geolocalización y el reconocimiento inteligente de residuos. A diferencia de otras soluciones, no solo documenta el problema, sino que conecta directamente con las entidades responsables para generar una respuesta rápida. De esta manera, ayuda a los ciudadanos a contribuir con la limpieza de su ciudad y a las administraciones a optimizar la recolección de residuos, logrando un impacto positivo tanto en la salud pública como en la sostenibilidad urbana.
+
+## Ciclo de Vida del Producto
+
+El ciclo de vida de Zerbin comprende las fases por las que pasará la aplicación desde su concepción hasta su madurez en el mercado. Comprender este ciclo permite anticipar los retos y planificar estrategias adecuadas para asegurar la sostenibilidad y el crecimiento del proyecto.
+
+### Etapa de Introducción
+
+Durante esta fase inicial, el enfoque está en el desarrollo y lanzamiento de la versión mínima viable (MVP) de la aplicación, que incluye las funcionalidades principales definidas en el Sprint 1: envío de reportes con foto, geolocalización automática y clasificación básica de residuos.
+
+**Estrategias clave:**
+
+-	Realizar pilotos con grupos reducidos de usuarios en zonas específicas de Medellín.
+
+-	Hacer campañas de sensibilización ciudadana y alianzas con universidades y colectivos ambientales para atraer a los primeros usuarios.
+
+-	Establecer canales de retroalimentación directa para identificar errores y oportunidades de mejora.
+
+### Etapa de Crecimiento
+
+Una vez validado el producto y corregidos los fallos iniciales, Zerbin entrará en una etapa de expansión y adquisición de nuevos usuarios.
+
+**Estrategias clave:**
+
+-	Escalar la infraestructura tecnológica para soportar mayor número de usuarios y reportes.
+
+-	Implementar un sistema de recompensas e incentivos que fomente el uso frecuente de la aplicación.
+
+-	Firmar convenios con entidades gubernamentales y operadores de aseo para garantizar respuestas rápidas a los reportes.
+
+### Etapa de Madurez
+
+En esta fase, la aplicación ya contará con una base sólida de usuarios y estará consolidada en la ciudad. El objetivo será mantener el uso constante y diferenciarse de posibles nuevos competidores.
+
+**Estrategias clave:**
+
+-	Incorporar funciones avanzadas como analítica predictiva de puntos críticos, reportes estadísticos y dashboards personalizados para las entidades.
+
+-	Ejecutar campañas de marketing digital orientadas a mantener el nivel de uso y engagement de los usuarios actuales.
+
+-	Evaluar la posibilidad de monetización mediante patrocinios o servicios premium para entidades privadas interesadas en datos ambientales.
+
+### Etapa de Declive (prevención)
+
+Aunque esta etapa puede ser lejana, es importante planificarla. Se prevé un posible descenso en el uso si surgen nuevas tecnologías o si se alcanza un alto nivel de limpieza urbana que reduzca la necesidad de reportes ciudadanos.
+
+**Estrategias clave:**
+
+-	Innovar constantemente incorporando nuevas funcionalidades o integraciones con otras plataformas ambientales.
+
+-	Explorar nuevos mercados (otras ciudades del Área Metropolitana del Valle de Aburrá o de Colombia).
+
+-	Renovar la imagen y experiencia de usuario de la aplicación para mantenerla atractiva.
+
+
+# Sección 5. Implementación
+
+## Cronograma
+
+El desarrollo de Zerbin se ha planificado bajo una metodología ágil basada en Sprints, permitiendo dividir el proyecto en fases manejables y asignar tareas específicas a cada integrante del equipo. Esta organización facilita un seguimiento constante del progreso y asegura que cada entrega incorpore avances funcionales tangibles.
+
+El primer Sprint, con una duración de 4 semanas, se enfocó en la implementación de las funcionalidades básicas que componen el primer MVP (Producto Mínimo Viable). Durante este periodo, se trabajó en paralelo en cuatro Historias de Usuario clave:
+
+•	Captura de fotografías desde la aplicación móvil.
+•	Envío de reportes con los datos recopilados al sistema backend.
+•	Clasificación automática de residuos mediante un modelo de IA básico.
+•	Captura automática de la ubicación GPS del usuario.
+
+
+Cada una de estas funcionalidades fue asignada a distintos integrantes del equipo, permitiendo un desarrollo colaborativo y eficiente. Al finalizar el Sprint, se realizó una integración de los módulos desarrollados y pruebas internas de funcionamiento.
+
+Siguiendo este mismo ritmo de trabajo, se proyecta que los siguientes Sprints también tengan una duración aproximada de 4 semanas cada uno, incorporando gradualmente nuevas funcionalidades y mejoras del sistema, como el sistema de recompensas, el panel de administración web, las notificaciones push y la optimización del modelo de IA.
+
+Este cronograma refleja un balance entre realismo y ambición, permitiendo alcanzar los objetivos planteados con entregas periódicas que aporten valor incremental al proyecto, garantizando que el producto evolucione de forma ordenada hasta su versión final.
+
+## Hitos Clave
+
+Para asegurar un avance ordenado y verificable en el desarrollo de Zerbin, se han definido una serie de hitos clave que marcan momentos críticos dentro del proyecto. Cada uno representa un logro medible y alcanzable, alineado con los objetivos generales y con las funcionalidades planificadas en los distintos Sprints.
+
+**•	Entrega del MVP inicial (Sprint 1):** Incluye la implementación de las funcionalidades básicas de captura de fotografías, geolocalización automática, envío de reportes al sistema y clasificación inicial de residuos mediante IA. Este hito valida la viabilidad técnica del proyecto y permite iniciar pruebas internas.
+
+**•	Pruebas piloto controladas (Sprint 2):** Lanzamiento de una versión funcional para un grupo reducido de usuarios, con el fin de evaluar la usabilidad, el rendimiento del sistema y la precisión del clasificador de residuos. Los resultados permitirán realizar mejoras antes del despliegue a mayor escala.
+
+**•	Integración con entidades de aseo (Sprint 3):** Desarrollo del panel de administración web y conexión directa con las entidades encargadas de la recolección de residuos. Este hito marca el paso de un prototipo a una solución operativa en el contexto real de Medellín.
+
+**•	Implementación del sistema de recompensas (Sprint 2):** Activación de un sistema de incentivos (puntos, cupones, reconocimientos) para aumentar el compromiso y la participación de los ciudadanos.
+
+Cada hito está pensado para medir el progreso de forma objetiva y comprobable, además de mantener a todo el equipo alineado con los objetivos generales del proyecto. Alcanzar estos hitos no solo valida el avance técnico, sino también el impacto social que Zerbin busca generar en el entorno urbano.
+
+## Recursos necesarios
+
+Para garantizar el correcto desarrollo, implementación y funcionamiento de Zerbin, es indispensable disponer de un conjunto de recursos tanto tecnológicos, humanos como logísticos, que respalden cada etapa del proyecto. La identificación y justificación de estos recursos permite asegurar que el equipo pueda alcanzar los objetivos propuestos de manera eficiente y realista.
+
+**Recursos Humanos**
+
+**•	Desarrolladores de software:** responsables de la construcción de la app móvil en React Native y del backend con FastAPI, incluyendo la integración de servicios, base de datos y lógica de negocio.
+
+**•	Especialista en inteligencia artificial:** encargado de entrenar e integrar el modelo de clasificación de residuos a partir de imágenes usando frameworks como TensorFlow o PyTorch.
+
+**•	Diseñador UX/UI:** responsable de la experiencia de usuario y de construir interfaces claras, accesibles y atractivas para facilitar la adopción de la app.
+
+**•	Tester o QA:** para ejecutar pruebas funcionales, de usabilidad y rendimiento, garantizando que las funcionalidades cumplan con los requisitos definidos.
+
+**•	Scrum Master:** coordina al equipo, gestiona el cronograma y vela por el cumplimiento de los objetivos de cada sprint.
+
+Sin estos roles claramente definidos, el proyecto carecería de especialización técnica y coordinación, dificultando el avance planificado y comprometiendo la calidad del producto.
+
+**Recursos Tecnológicos**
+
+**•	Plataforma de desarrollo móvil:** uso de React Native para construir la app multiplataforma (Android/iOS).
+
+**•	Backend y API REST:** desarrollado con FastAPI en Python para manejar la lógica de negocio y el procesamiento de reportes.
+
+**•	Base de datos:** uso de PostgreSQL para el almacenamiento estructurado y seguro de la información.
+
+**•	Servicios en la nube:** despliegue en Amazon Web Services o Google Cloud Platform, que ofrecen escalabilidad y alta disponibilidad.
+
+**•	Geolocalización:** integración con Google Maps API para capturar la ubicación exacta de los reportes.
+
+**•	Almacenamiento de imágenes:** uso de Amazon S3 o Firebase Storage para guardar de forma eficiente y segura las fotografías capturadas.
+
+**•	Notificaciones push:** implementación con Firebase Cloud Messaging para avisos y confirmaciones a los usuarios.
+
+Estos recursos tecnológicos son esenciales para garantizar que la aplicación funcione de manera rápida, estable, escalable y segura, cumpliendo con los requisitos funcionales y no funcionales definidos.
+
+**Recursos Logísticos**
+
+**•	Herramientas de colaboración y control de versiones:** como GitHub para gestionar el código, documentación y flujos de trabajo.
+
+**•	Plataformas de diseño y prototipado:** como Figma para crear y validar interfaces antes de implementarlas.
+
+**•	Dispositivos móviles para pruebas:** teléfonos Android e iOS que permitan evaluar el desempeño real de la app en distintos entornos.
+
+**•	Entornos de prueba en la nube:** para realizar test de carga, escalabilidad y rendimiento.
+
+Estos recursos permiten organizar el trabajo colaborativo, validar el producto en condiciones reales y asegurar que el resultado final cumpla con los estándares de calidad esperados.
+
