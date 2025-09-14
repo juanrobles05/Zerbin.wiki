@@ -2,7 +2,7 @@
 
 Bienvenido a la Wiki del proyecto **Zerbin**.
 
-<img width="714" height="398" alt="image" src="https://github.com/user-attachments/assets/48a37077-fb72-4351-8f46-f95289372f8b" />
+<img width="1072" height="564" alt="Logo" src="https://github.com/user-attachments/assets/9a8befde-9921-4120-8647-b0e9bf280b2d" />
 
 ## Índice Rápido
 
