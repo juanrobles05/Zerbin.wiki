@@ -55,3 +55,157 @@ Esta coherencia asegura una evolución ordenada del proyecto desde sus primeras 
 -	Integrar la plataforma con entidades gubernamentales y operadores de aseo, para que las alertas lleguen de forma automatizada y priorizada.
 
 -	Expandir el uso de Zerbin a otros municipios del Área Metropolitana del Valle de Aburrá y posteriormente a otras ciudades del país.
+
+
+
+# Sección 2. Descripción del negocio
+
+## Historia y Antecedentes
+
+Durante los últimos años, la ciudad de Medellín ha enfrentado una creciente crisis ambiental asociada a la inadecuada disposición de residuos sólidos urbanos. Aunque se han implementado campañas de concientización ciudadana, estrategias de reciclaje e incluso sanciones económicas para quienes incumplen la normatividad, el problema persiste y tiende a agravarse.
+
+De acuerdo con datos de la Alcaldía de Medellín y del Área Metropolitana del Valle de Aburrá, la ciudad genera diariamente entre 1.900 y 2.000 toneladas de residuos sólidos, los cuales son transportados al Relleno Sanitario La Pradera, ubicado en el municipio de Don Matías, al norte del Valle de Aburrá.
+
+Este relleno no solo recibe los desechos de Medellín, sino también de aproximadamente 40 municipios cercanos, acumulando más de 3.300 toneladas de residuos cada día.
+
+La presión constante sobre este sitio de disposición final ha sido tan alta que La Pradera alcanzó su vida útil en abril de 2024, situación que ha encendido alarmas sobre el riesgo de un colapso ambiental y sanitario en toda la región.
+
+Además, cada habitante de Medellín produce en promedio 0,57 kg de residuos al día, lo que equivale a más de 600.000 toneladas anuales solo en el área urbana. Sin embargo, solo entre el 15 % y 16 % de estos residuos son reciclados o aprovechados, mientras que el resto termina en el relleno sanitario sin ningún tipo de clasificación previa. Esto evidencia una débil cultura de separación en la fuente y limitadas herramientas tecnológicas y operativas para el manejo de los residuos.
+
+La acumulación de basuras en zonas públicas ha traído consecuencias visibles: obstrucción de sistemas de alcantarillado, proliferación de vectores, malos olores, afectaciones en la salud pública y deterioro de la imagen urbana. Si bien existen iniciativas como la de la Fundación Aburrá Verde, que logró evitar que más de 29.000 toneladas de residuos llegaran a La Pradera en 2024 mediante procesos de clasificación y reciclaje, estos esfuerzos aún resultan insuficientes frente al volumen total generado por la ciudad.
+
+Ante este panorama, surge Zerbin, una propuesta tecnológica que busca integrar el uso de dispositivos móviles, geolocalización y participación ciudadana para reportar puntos críticos de acumulación de residuos. La aplicación pretende ser una herramienta colaborativa que conecte directamente a la ciudadanía con las entidades responsables de la recolección, con el fin de acelerar la atención de reportes, promover la cultura de separación en la fuente y disminuir la carga sobre el sistema de disposición final de basuras.
+
+Zerbin nace, así como respuesta innovadora a una problemática ambiental urbana que requiere soluciones urgentes, sostenibles y participativas, alineadas con los objetivos de sostenibilidad y calidad de vida para los habitantes de Medellín.
+
+## Misión
+Facilitar la gestión sostenible de residuos sólidos en Medellín mediante una plataforma tecnológica que conecte ciudadanos y entidades recolectoras, promoviendo la corresponsabilidad ambiental y el aprovechamiento eficiente de los recursos.
+
+## Visión
+Ser una herramienta líder en Colombia en la gestión inteligente de residuos, consolidando a Medellín como referente en innovación urbana y sostenibilidad, y expandiendo el modelo a otras ciudades del país en los próximos cinco años.
+
+## Valores
+Zerbin se fundamenta en la innovación tecnológica como motor de cambio, promoviendo la colaboración ciudadana para enfrentar de manera conjunta la problemática de los residuos. Su cultura está guiada por la sostenibilidad, garantizando que cada acción contribuya al cuidado del medio ambiente; la transparencia, que asegura confianza en el manejo de datos y en los procesos de reporte; y la responsabilidad social, que orienta sus esfuerzos hacia el bienestar de la comunidad y la mejora de la calidad de vida urbana.
+
+
+# Sección 3. Análisis del Mercado
+
+## Investigación del Mercado
+
+Para el desarrollo del proyecto Zerbin, se realizó una investigación de mercado con el objetivo de comprender a fondo el contexto actual de la gestión de residuos en Medellín, identificar las principales necesidades de los actores involucrados (ciudadanía, entidades públicas, empresas recolectoras) y evaluar el potencial de adopción de una solución tecnológica basada en el reporte ciudadano y el uso de inteligencia artificial.
+
+La investigación se abordó desde dos frentes:
+
+**Análisis del entorno local**
+
+Se recopilaron y analizaron datos oficiales de la Alcaldía de Medellín, el Área Metropolitana del Valle de Aburrá y la Empresa de Servicios Públicos de Medellín (EMVARIAS), donde se evidenció que Medellín produce entre 1.900 y 2.000 toneladas de residuos diarios, con una tasa de aprovechamiento cercana al 15 % y que el Relleno Sanitario La Pradera alcanzó su vida útil en 2024.
+
+Se revisaron también informes de entidades ambientales y medios locales que alertan sobre los impactos de la disposición inadecuada de residuos en la salud pública, el medioambiente y la imagen urbana de la ciudad.
+
+**Estudio de mercado tecnológico y benchmarking**
+
+Se investigaron aplicaciones y plataformas similares existentes en el mercado nacional e internacional, como Litterati y TrashOut, identificando sus funcionalidades principales, estrategias de adopción ciudadana y limitaciones.
+
+Este análisis permitió establecer los diferenciadores clave de Zerbin, como el uso de clasificación automática de residuos mediante IA, la integración directa con entidades locales y un sistema de recompensas que motive la participación activa de los ciudadanos.
+
+Todas las fuentes empleadas provienen de documentos oficiales, reportes recientes (2023–2024) y sitios web confiables de entidades reconocidas, lo que garantiza la actualidad y veracidad de los datos analizados. Esta base sólida de información permitió definir con claridad el problema, validar su relevancia y diseñar una propuesta alineada con las necesidades reales del entorno, reduciendo así los riesgos de rechazo o baja adopción del sistema.
+
+## Segmentación del Mercado
+
+Para garantizar que la solución propuesta por Zerbin responda de manera efectiva a las necesidades reales del entorno, se realizó un ejercicio de segmentación del mercado, con el fin de identificar y clasificar los grupos de usuarios que interactuarán directa o indirectamente con la aplicación, así como comprender sus motivaciones, limitaciones y expectativas frente a un sistema de reporte de residuos.
+
+La segmentación se realizó en función de criterios demográficos, geográficos y funcionales, dando como resultado los siguientes segmentos clave:
+
+**1.	Ciudadanos y residentes urbanos**
+
+**Perfil:** Habitantes de Medellín, principalmente jóvenes y adultos entre 16 y 45 años, con acceso frecuente a dispositivos móviles e internet.
+
+**Necesidades:** Contar con una herramienta rápida, sencilla y confiable para reportar puntos críticos de acumulación de residuos en tiempo real. Desean contribuir a su entorno, pero requieren incentivos y facilidad de uso para mantener la participación activa.
+
+**2.	Entidades públicas responsables de la gestión de residuos**
+
+**Perfil:** Organismos como la Alcaldía de Medellín, Área Metropolitana del Valle de Aburrá y empresas operadoras de recolección como EMVARIAS.
+
+**Necesidades: **Disponer de información georreferenciada y actualizada sobre los puntos de acumulación de basura para priorizar acciones de limpieza, optimizar recursos logísticos y mejorar los indicadores de gestión ambiental.
+
+**3.	Empresas privadas de reciclaje y economía circular**
+
+**Perfil:** Empresas y cooperativas que se dedican a la recolección, clasificación y valorización de residuos reciclables.
+
+**Necesidades:** Acceso a reportes clasificados por tipo de residuo para planificar rutas eficientes, incrementar el volumen de materiales recuperados y reducir costos operativos.
+
+**4.	Instituciones educativas y organizaciones comunitarias**
+
+**Perfil:** Colegios, universidades y colectivos ambientales que promueven la educación ambiental y el activismo ciudadano.
+
+**Necesidades:** Plataformas que faciliten la participación de sus miembros en campañas ecológicas, y que ofrezcan métricas para evaluar el impacto de sus acciones.
+
+Esta segmentación permite que Zerbin pueda adaptar su diseño, su interfaz y sus estrategias de adopción de acuerdo con los intereses y capacidades de cada grupo, favoreciendo así una mayor aceptación de la aplicación, una participación sostenida y un impacto ambiental medible en la ciudad.
+
+## Clientes Objetivo
+
+Zerbin está dirigido a un grupo de clientes objetivo claramente definidos, que representan a los principales actores involucrados en la generación, gestión y mitigación de residuos sólidos en Medellín. Comprender sus comportamientos, motivaciones y preferencias permite diseñar una solución que encaje de forma natural en sus rutinas diarias y resuelva problemas reales de su contexto.
+
+**1.	Ciudadanos comprometidos con el medioambiente**
+
+**Comportamientos:** Son personas que muestran sensibilidad ambiental y buscan aportar de forma activa a su comunidad. Suelen participar en actividades ecológicas, ferias de reciclaje o voluntariados ambientales.
+
+**Preferencias:** Valoran aplicaciones que sean intuitivas, visuales y rápidas de usar. Les motivan los sistemas de recompensas, logros o reconocimientos digitales que visibilicen su contribución.
+
+**Insight:** Aunque tienen disposición a participar, suelen desmotivarse si los procesos son complejos o no perciben resultados visibles de sus acciones.
+
+
+**2.	Usuarios habituales de dispositivos móviles**
+
+**Comportamientos:** Personas que pasan buena parte del día conectadas, acostumbradas a realizar múltiples gestiones (compras, pagos, movilidad, etc.) desde su celular.
+
+**Preferencias:** Aplicaciones livianas, de fácil navegación y con integración de funciones automáticas como geolocalización, cámara y notificaciones push.
+
+**Insight:** Este grupo busca inmediatez y simplicidad: si la experiencia es fluida, es más probable que adopten Zerbin como un hábito cotidiano.
+
+
+**3.	Entidades operadoras de recolección y limpieza urbana**
+
+**Comportamientos:** Realizan labores programadas de aseo, pero carecen de información en tiempo real sobre nuevas acumulaciones de basura. Dependen de reportes manuales o inspecciones presenciales.
+
+**Preferencias:** Sistemas que entreguen datos confiables, georreferenciados y fáciles de visualizar para optimizar sus rutas y recursos.
+
+**Insight:** Necesitan que Zerbin funcione como un puente entre el ciudadano y la entidad, evitando la dispersión de reportes y consolidando información en una única plataforma.
+
+
+**4.	Empresas y cooperativas de reciclaje**
+
+**Comportamientos:** Se desplazan constantemente por la ciudad recogiendo materiales reciclables, pero no siempre saben en qué puntos hay mayor concentración de residuos útiles.
+
+**Preferencias:** Herramientas que permitan filtrar reportes por tipo de residuo y planificar su logística para maximizar la recolección.
+
+**Insight:** Ven en Zerbin una oportunidad para aumentar sus ingresos, pero solo si la información es precisa y actualizada.
+
+## Análisis de competencia 
+
+El mercado de soluciones digitales orientadas a la gestión de residuos y la participación ciudadana cuenta con diversas aplicaciones y plataformas que, si bien abordan problemas similares, presentan enfoques, funcionalidades y alcances distintos. Analizar esta competencia permite entender el panorama actual, identificar brechas y fortalecer la propuesta de valor de Zerbin.
+
+Entre los principales competidores se destacan:
+
+**•	Litterati**
+
+**Puntos fuertes:** Plataforma global reconocida que promueve el registro y clasificación de residuos mediante fotografías geolocalizadas. Cuenta con una comunidad activa y alianzas con entidades educativas y ambientales. Posee un sistema de gamificación que motiva la participación.
+
+**Puntos débiles:** Se centra principalmente en campañas educativas y de concientización, sin una conexión directa con entidades locales de recolección de residuos. Su enfoque global no atiende necesidades específicas de ciudades como Medellín.
+
+**•	TrashOut**
+
+**Puntos fuertes:** Aplicación que permite a los usuarios reportar vertederos ilegales, generando mapas colaborativos que visibilizan puntos críticos de contaminación. Tiene alcance en varios países y cuenta con métricas ambientales abiertas.
+
+**Puntos débiles:** Aunque es útil para identificar puntos de acumulación, no cuenta con mecanismos de respuesta directa por parte de las autoridades locales, ni con incentivos claros para los usuarios ciudadanos.
+
+**•	BasuReApp**
+
+**Puntos fuertes:** Orientada a promover la separación en la fuente y la recolección selectiva de residuos, con alianzas con cooperativas de recicladores. Tiene un enfoque educativo local y adaptado a la normativa colombiana.
+
+**Puntos débiles:** Su adopción ha sido baja debido a interfaces poco intuitivas y escasa difusión. No cuenta con integración de inteligencia artificial ni notificaciones en tiempo real.
+
+Este análisis evidencia que, si bien existen aplicaciones que abordan la problemática de los residuos, ninguna ofrece una solución completa que combine: geolocalización automática, clasificación inteligente de residuos mediante IA, interacción directa con entidades de aseo y un sistema de incentivos para los ciudadanos, como lo plantea Zerbin. Esto coloca al proyecto en una posición competitiva favorable, con la posibilidad de adaptarse específicamente al contexto urbano de Medellín y responder de manera más eficiente a la crisis de gestión de residuos.
+
+
+
