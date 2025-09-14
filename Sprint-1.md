@@ -428,7 +428,7 @@ Gracias a esta planificación técnica, el proyecto alcanzó un MVP funcional, r
 
 ## Estándares de nombramiento
 
-## Estrategia de Branching Usada
+**Estrategia de Branching Usada**
 
 Para el desarrollo colaborativo de Zerbin, el equipo adoptó una estrategia de branching en Git, con el fin de permitir que cada integrante pudiera trabajar de manera independiente sobre su Historia de Usuario (HU) asignada, evitando conflictos de código y asegurando un flujo de integración ordenado.
 La estructura del repositorio en GitHub se organizó en cuatro ramas principales:
