@@ -434,15 +434,15 @@ A continuación, se explica con detalle por qué ese nombramiento es adecuado, q
 
 **1. Principios generales que guían el estándar**
 
-*** Unívoco y predecible:** Un nombre debe informar inmediatamente qué contiene o qué hace el archivo/componente.
+**Unívoco y predecible:** Un nombre debe informar inmediatamente qué contiene o qué hace el archivo/componente.
 
-*** Consistente:** Usar un mismo estilo según el tipo de elemento (archivos Python, clases, endpoints, componentes React, hooks, assets, ramas, commits).
+**Consistente:** Usar un mismo estilo según el tipo de elemento (archivos Python, clases, endpoints, componentes React, hooks, assets, ramas, commits).
 
-*** Convenciones del ecosistema:** Ajustarse a las convenciones del lenguaje/plataforma (PEP8 para Python, PascalCase para componentes React, camelCase para variables JS, etc.).
+**Convenciones del ecosistema:** Ajustarse a las convenciones del lenguaje/plataforma (PEP8 para Python, PascalCase para componentes React, camelCase para variables JS, etc.).
 
-*** Facilita la colaboración:** Que cualquier integrante (nuevo o externo) encuentre rápidamente el código y entienda responsabilidades.
+**Facilita la colaboración:** Que cualquier integrante (nuevo o externo) encuentre rápidamente el código y entienda responsabilidades.
 
-*** Soporta automatización:** nombres consistentes permiten reglas de CI, linters, generación de documentación, releases y scripts.
+**Soporta automatización:** nombres consistentes permiten reglas de CI, linters, generación de documentación, releases y scripts.
 
 
 **2. Justificación específica por capas y ejemplos de la estructura**
