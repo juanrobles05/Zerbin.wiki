@@ -428,6 +428,191 @@ Gracias a esta planificación técnica, el proyecto alcanzó un MVP funcional, r
 
 ## Estándares de nombramiento
 
+La estructura de nombramiento que han definido para el proyecto Zerbin (tal y como se muestra en la estructura del backend y frontend) está pensada para mejorar tres cosas fundamentales: legibilidad, mantenibilidad y colaboración. La estructura del repositorio que adjuntaste (con carpetas como app/core, models, schemas, api/v1, services, ai, tests, y en el frontend components, screens, hooks, services, assets, etc.) ya refleja un criterio consistente de organización que facilita entender dónde vive cada artefacto del sistema. 
+
+estruct proyect
+
+A continuación te explico con detalle por qué ese nombramiento es adecuado, qué beneficios aporta y recomendaciones prácticas (reglas concretas) que justifican cada elección.
+
+1. Principios generales que guían el estándar
+
+Unívoco y predecible: Un nombre debe informar inmediatamente qué contiene o qué hace el archivo/componente.
+
+Consistente: Usar un mismo estilo según el tipo de elemento (archivos Python, clases, endpoints, componentes React, hooks, assets, ramas, commits).
+
+Convenciones del ecosistema: Ajustarse a las convenciones del lenguaje/plataforma (PEP8 para Python, PascalCase para componentes React, camelCase para variables JS, etc.).
+
+Facilita la colaboración: Que cualquier integrante (nuevo o externo) encuentre rápidamente el código y entienda responsabilidades.
+
+Soporta automatización: nombres consistentes permiten reglas de CI, linters, generación de documentación, releases y scripts.
+
+2. Justificación específica por capas y ejemplos de la estructura
+Backend (FastAPI / Python)
+
+Paquetes y módulos (app/core, app/models, app/schemas, app/api/v1/endpoints, app/services, app/crud, app/utils)
+
+Razonamiento: Agrupar por responsabilidad (core = configuración, models = ORM, schemas = validación, api = rutas, services = lógica de negocio, crud = acceso a datos, utils = utilidades) permite localizar rápidamente la funcionalidad que se desea modificar o revisar.
+
+Convención sugerida: nombres de archivos en snake_case (report_service.py, database.py) y nombres de clases en PascalCase (Report, UserCreateSchema) — esto sigue PEP8 y patrones comunes en Python.
+
+Ejemplo en su estructura: app/models/report.py, app/services/report_service.py, app/api/v1/endpoints/reports.py (coherencia clara entre lugar y responsabilidad). 
+
+estruct proyect
+
+Schemas / Pydantic (schemas/*.py)
+
+Razonamiento: Los schemas validan los contratos de entrada/salida. Nombrarlos con sufijos claros (UserCreate, UserRead, ReportCreate, ReportRead) mejora la comprensión de la finalidad.
+
+Convención: Clases PascalCase y archivos snake_case por grupo funcional (user.py, report.py).
+
+Modelos ORM (models/*.py)
+
+Razonamiento: Las clases de modelos representan tablas; usar nombres de clase en singular y PascalCase (User, Report) y nombres de tablas en minúsculas y snake_case (users, reports) mantiene consistencia entre código y BD.
+
+Rutas / API (api/v1/endpoints/*.py)
+
+Razonamiento: Versionar /api/v1/ y agrupar endpoints por recurso (reports.py, users.py) facilita evolución de la API.
+
+Convención REST: endpoints en plural, por ejemplo: GET /api/v1/reports, POST /api/v1/reports.
+
+Servicios y utilidades (services, utils)
+
+Razonamiento: Separar la lógica compleja (IA, notificaciones, almacenamiento) en servicios desacopla la capa de transporte (APIs) de la lógica del negocio y facilita pruebas unitarias.
+
+Ejemplo: ai_service.py y ai/classifier.py en su estructura. 
+
+estruct proyect
+
+Tests (tests/...)
+
+Razonamiento: Nombrar archivos de pruebas con prefijo test_ permite que pytest detecte pruebas automáticamente (tests/api/test_reports.py).
+
+Convención: reflejar la jerarquía del código que se prueba, por ejemplo tests/services/test_ai_service.py.
+
+Configuración y entorno
+
+.env.example y .env como estándar; .env en .gitignore. Justifica seguridad y replicabilidad del entorno.
+
+Migrations (alembic/versions/`)**
+
+Razonamiento: alembic usa timestamps y descripciones en los archivos de versión; mantener esa convención ayuda a reconstruir historial de esquema.
+
+Frontend (React Native / JS)
+
+Componentes y pantallas (components/, screens/Camera, screens/Home)
+
+Razonamiento: Componentes reutilizables en components/, pantallas completas en screens/. El uso de subcarpetas por pantalla mejora la modularidad.
+
+Convención: Nombres de componentes en PascalCase (CameraScreen.js, ReportCard.js), hooks en camelCase y prefijo use (useCamera.js, useLocation.js) — ya coincidente con su estructura. 
+
+estruct proyect
+
+Servicios (services/api, services/location)
+
+Razonamiento: Separar la lógica de consumo de API y servicios de dispositivo facilita pruebas y evita mezclar UI y lógica.
+
+Assets (assets/images, assets/icons, assets/fonts)
+
+Recomendación de nombrado: archivos kebab-case o snake_case en minúsculas (logo-zerbin.png, icon-camera.svg) para evitar problemas en distintos OS.
+
+3. Reglas concretas recomendadas (ejemplos y estándares aplicables)
+Para Python / Backend
+
+Archivos/ módulos: snake_case.py (ej. report_service.py, model_loader.py)
+
+Clases y Pydantic models: PascalCase (ej. Report, UserCreate)
+
+Constantes: UPPER_SNAKE_CASE (ej. DEFAULT_PAGE_SIZE)
+
+Variables/funciones: snake_case (ej. get_report_by_id())
+
+Paquetes/carpetas: nombres en plural cuando agrupan entidades (models, services, tests).
+
+API URLs: lowercase y plural (/api/v1/reports).
+
+Para JS / React Native (frontend)
+
+Componentes React: PascalCase.js (ej. CameraScreen.js)
+
+Hooks: useSomething.js (ej. useLocation.js)
+
+Servicios/Utils: camelCase.js o snake_case.js según preferencia del equipo (apiService.js)
+
+Assets: kebab-case en minúsculas (background-landing.jpg).
+
+Branching / Git
+
+Rama principal: main o master para la versión estable.
+
+Rama de integración: development si se usa; en su caso, si integran directamente a main mantener disciplina.
+
+Ramas de trabajo: Preferible feature/<hu-id>-<short-desc> o user/<nombre>/feature-<desc> en lugar de nombres solo personales.
+
+Ejemplo sugerido: feature/hu12-enviar-reportes o feature/enviar-reportes-robles.
+
+Por qué: facilita búsqueda, automatización (CI por patrón de branch), y documentación del historial por funcionalidad.
+
+Commits: usar Conventional Commits: feat:, fix:, chore:, docs:, test:.
+
+Ejemplo: feat(api): add report upload endpoint.
+
+API / Endpoints
+
+Versionado: /api/v1/... (ya en su estructura)
+
+Recursos en plural: /reports, /users, /uploads
+
+Operaciones REST: usar verbos HTTP; no incluir verbos en la ruta (POST /reports para crear).
+
+4. Beneficios concretos del estándar propuesto
+
+Onboarding rápido: un nuevo desarrollador identifica inmediatamente dónde mirar para una HU: models/ → DB, services/ → lógica, api/v1/endpoints/ → rutas.
+
+Menor fricción en revisiones: PRs más fáciles de revisar cuando archivos y responsabilidades están bien nombrados.
+
+Automatización y CI: linters (Pylint, ESLint), tests automáticos y generación de docs pueden integrarse y buscar patrones de nombres.
+
+Escalabilidad: a medida que el proyecto crezca, la misma convención permite agrandar módulos sin perder claridad.
+
+Trazabilidad y Mantenimiento: migraciones, tests y versiones quedan asociadas fácilmente a componentes concretos.
+
+5. Observaciones y recomendaciones de mejora (prácticas que podéis adoptar ahora)
+
+Estandarizar ramas: pasar de Robles, Palacios, JuanManuel a feature/robles/enviar-reportes o feature/enviar-reportes-robles. Mantener ramas personales solo como user/<nombre>/work si lo desean, pero las PRs deben apuntar a development o main según política.
+
+Adoptar Conventional Commits para facilitar changelogs automáticos.
+
+Documentar el estándar en CONTRIBUTING.md y README.md (ej.: reglas de naming, cómo hacer PR, plantilla de PR).
+
+Configurar linters (Pylint para backend, ESLint + Prettier para frontend) con reglas que reflejen este estándar para forzar consistencia.
+
+Naming de recursos en la nube: S3 buckets y demás recursos con prefijos del proyecto y el entorno: zerbin-uploads-dev, zerbin-uploads-prod.
+
+Tablas BD: usar snake_case y plural (reports, waste_classifications) para claridad en SQL.
+
+6. Ejemplos aplicados a tu estructura (casos reales de su árbol)
+
+backend/app/core/config.py → contiene configuración: nombre claro, fácil de localizar. 
+
+estruct proyect
+
+backend/app/models/report.py → modelo Report (clase Report) y tabla reports en BD. 
+
+estruct proyect
+
+backend/app/api/v1/endpoints/reports.py → rutas relativas a reportes; mantiene versionado y agrupamiento lógico. 
+
+estruct proyect
+
+frontend/src/hooks/useCamera.js → hook personalizado con prefijo use (buen patrón de React). 
+
+estruct proyect
+
+7. Conclusión (breve)
+
+El estándar de nombramiento que has mostrado y que te propongo formalizar con las reglas arriba descritas es adecuado y coherente con las mejores prácticas del ecosistema (Python/FastAPI + React Native). Aporta claridad, facilita la colaboración y permite escalar el proyecto con control. Aplicando linters y documentando estas normas en CONTRIBUTING.md y README.md lograrás que el equipo se adhiera al estándar y que el código mantenga calidad y trazabilidad a lo largo del desarrollo.
+
+
 ## Análisis estático de código
 
 Como parte de las estrategias para asegurar la calidad y mantenibilidad del código en el proyecto Zerbin, se ha planeado implementar Pylint como herramienta de análisis estático de código en el desarrollo del backend construido con FastAPI en Python.
