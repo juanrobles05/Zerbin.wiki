@@ -450,6 +450,137 @@ Gracias a esta planificación técnica, el proyecto alcanzó un MVP funcional, r
 
 # 3. Diseño de casos de Pruebas Funcionales
 
+# Casos de Prueba Manuales - Sprint 1
+
+## HU1: Take photos of waste with camera
+
+**Descripción:**  
+Como usuario quiero poder tomar una foto del residuo con la cámara de mi dispositivo, visualizarla antes de enviarla y adjuntarla al reporte.
+
+### Casos
+- **HU1-01**: La cámara abre dentro de la app  
+  **Pasos**: Abrir app → Tap “Abrir Cámara”  
+  **Resultado esperado**: Vista de cámara se muestra sin salir de la app  
+
+- **HU1-02**: Previsualizar antes de subir  
+  **Pasos**: En cámara → disparar → ver pantalla de preview  
+  **Resultado esperado**: Se muestra imagen capturada con controles Confirmar/Reintentar  
+
+- **HU1-03**: Adjuntar foto al envío  
+  **Pasos**: En preview → Confirmar  
+  **Resultado esperado**: La petición de subida incluye la foto en el cuerpo del reporte  
+
+- **HU1-04**: Denegar permiso de cámara  
+  **Pasos**: Denegar permisos al abrir cámara  
+  **Resultado esperado**: Se muestra mensaje de error y la app no se cierra  
+
+- **HU1-05**: Reintentar foto  
+  **Pasos**: En preview → Retomar foto  
+  **Resultado esperado**: Se actualiza la preview con la nueva imagen  
+
+### Imagenes de pruebas
+<img width="304" height="648" alt="image" src="https://github.com/user-attachments/assets/49a3c426-85a8-4b7a-837e-f188b06e2b3a" />
+<img width="304" height="648" alt="image" src="https://github.com/user-attachments/assets/64d5ab1b-899c-44da-8ef9-1992df06e353" />
+
+
+
+---
+
+## HU8: AI waste classification
+
+**Descripción:**  
+Como sistema quiero procesar automáticamente la imagen con IA para clasificar el tipo de residuo.
+
+### Casos
+- **HU8-01**: Enviar imagen a IA  
+  **Pasos**: Tomar foto → Confirmar  
+  **Resultado esperado**: Backend llama al modelo IA con la imagen  
+
+- **HU8-02**: Mostrar tipo de residuo  
+  **Pasos**: Backend responde con `{type: "Paper"}`  
+  **Resultado esperado**: UI muestra “Paper”  
+
+- **HU8-03**: Mostrar porcentaje de confianza  
+  **Pasos**: Backend responde con `confidence: 0.97`  
+  **Resultado esperado**: UI muestra “97%”  
+
+- **HU8-04**: Baja confianza  
+  **Pasos**: Backend responde con `confidence: 0.45`  
+  **Resultado esperado**: UI muestra “Unknown” o mensaje indicativo  
+
+- **HU8-05**: Error en IA  
+  **Pasos**: Backend responde error 500  
+  **Resultado esperado**: UI muestra error y permite reintento
+
+### Imagenes de pruebas
+<img width="304" height="648" alt="image" src="https://github.com/user-attachments/assets/2bb30b4b-403c-45c6-a501-a438017e4391" />
+<img width="304" height="648" alt="image" src="https://github.com/user-attachments/assets/f975d70e-b5cc-4424-99f4-066658b16b1b" />
+
+
+---
+
+## HU4: Auto-capture GPS location
+
+**Descripción:**  
+Como usuario quiero que la app capture automáticamente mi ubicación al tomar la foto.
+
+### Casos
+- **HU4-01**: Solicitar permisos de ubicación  
+  **Pasos**: Tap “Abrir Cámara” por primera vez  
+  **Resultado esperado**: Sistema solicita permisos de ubicación 
+
+- **HU4-02**: Obtener coordenadas  
+  **Pasos**: Conceder permisos → Tomar foto  
+  **Resultado esperado**: Se capturan lat/lon del momento de la foto  
+
+- **HU4-03**: Mostrar ubicación capturada  
+  **Pasos**: En preview, presionar botón de pin  
+  **Resultado esperado**: Se muestra badge con lat/lon  
+
+- **HU4-04**: GPS deshabilitado  
+  **Pasos**: Desactivar GPS en el dispositivo → Tomar foto  
+  **Resultado esperado**: Se muestra mensaje “Ubicación no disponible”  
+
+- **HU4-05**: Cambio de ubicación entre fotos  
+  **Pasos**: Moverse físicamente o simular cambio de coordenadas → Tomar dos fotos distintas  
+  **Resultado esperado**: Coordenadas diferentes en cada foto 
+
+### Imagenes de pruebas
+
+<img width="304" height="648" alt="image" src="https://github.com/user-attachments/assets/1304ac52-d551-414a-be0c-a36d066799c4" />
+<img width="304" height="648" alt="image" src="https://github.com/user-attachments/assets/8f9b4b94-e13c-4294-b82e-526c6fc4b935" />
+ 
+
+---
+
+## HU6: Send report to system
+
+**Descripción:**  
+Como usuario quiero enviar un reporte con foto y ubicación para que sea procesado y visto por los recolectores.
+
+### Casos
+- **HU6-01**: Enviar foto + ubicación  
+  **Pasos**: Tomar foto + Confirmar  
+  **Resultado esperado**: Backend recibe imagen y coordenadas  
+
+- **HU6-02**: Confirmación de envío  
+  **Pasos**: Backend responde con 200 OK  
+  **Resultado esperado**: UI muestra mensaje “Éxito” y retorna a pantalla anterior  
+
+- **HU6-03**: Error de conectividad  
+  **Pasos**: Apagar red → Confirmar  
+  **Resultado esperado**: UI muestra “No se pudo enviar” y conserva la foto en preview  
+
+- **HU6-04**: Progreso de subida  
+  **Pasos**: Subir imagen >5 MB  
+  **Resultado esperado**: UI muestra indicador de progreso de carga  
+
+### Imagenes de pruebas
+<img width="304" height="648" alt="image" src="https://github.com/user-attachments/assets/3d8eb8dd-32f6-4181-8c64-fb5aa85cab6e" />
+<img width="304" height="648" alt="image" src="https://github.com/user-attachments/assets/09a2efe7-3a05-4bf0-87c1-4b9b9963538e" />
+
+
+
 # 4. Checklist Calidad del Software
 
 ## Estándares de nombramiento
