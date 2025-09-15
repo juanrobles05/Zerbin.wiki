@@ -5,6 +5,32 @@
 
 Zerbin es una solución tecnológica que busca mejorar la gestión de residuos sólidos en Medellín mediante una aplicación móvil que permite a los ciudadanos reportar puntos críticos de acumulación de basuras. La propuesta de valor se centra en integrar la participación ciudadana, geolocalización, clasificación de residuos con IA y alertas inmediatas a las entidades recolectoras, resolviendo de manera innovadora la problemática ambiental de la disposición inadecuada de residuos.
 
+## Fundadores/Equipo de Gestión
+
+**Juan Diego Robles:**
+
+Participé en el desarrollo de la funcionalidad para enviar reportes de residuos al sistema junto a Yasir Blandón. Esta experiencia me permitió fortalecer mis conocimientos en FastAPI y el diseño de API REST, trabajando en la recepción y validación de datos enviados por los usuarios. También aprendí a estructurar mejor el código y a gestionar la comunicación entre el frontend y el backend, lo que mejoró mis habilidades técnicas y de colaboración en equipo.
+
+**Yasir Blandon:**
+
+Trabajé junto a mi compañero Juan Diego Robles en el desarrollo de la funcionalidad para enviar reportes de residuos al sistema. Esta tarea me permitió fortalecer mis habilidades en el manejo del backend con FastAPI, especialmente en la creación de endpoints y en la gestión de datos enviados desde la aplicación.
+
+**Lorena Goez:**
+
+Colaboré con Juan Manuel Montoya en la implementación del clasificador de residuos mediante inteligencia artificial, utilizando PyTorch y FastAPI para integrar el modelo con el backend. Durante el proceso desarrollé nuevas habilidades en el manejo de modelos de IA y su despliegue, así como en la gestión de dependencias y librerías, lo que me permitió comprender mejor el flujo de datos y la lógica de predicción.
+
+**Santiago Palacio:**
+
+Desarrollé la funcionalidad de captura automática de la ubicación del usuario en la aplicación, utilizando el sistema de geolocalización disponible en React Native. Aprendí a gestionar permisos de GPS, a integrar servicios de localización y a enviar coordenadas junto con los reportes, lo que me permitió mejorar mis habilidades en el trabajo con sensores y APIs nativas en entornos móviles.
+
+**Juan Manuel Montoya:** 
+
+Tuve la oportunidad de desarrollar un analizador de residuos de basura, una herramienta innovadora diseñada para clasificar desechos de manera eficiente. A pesar de ser una tecnología nueva para mí, logré implementar las funcionalidades requeridas sin mayores complicaciones, lo que me permitió adaptarme rápidamente al entorno de desarrollo. Utilicé FastAPI y PyTorch para construir el backend, integrando un modelo de inteligencia artificial para la clasificación de residuos, y resolví desafíos técnicos como la configuración de dependencias y la optimización de importaciones, lo que fortaleció mi confianza en el manejo de herramientas modernas. La experiencia fue muy gratificante y me encuentro muy motivado para continuar con el desarrollo en los siguientes sprints.
+ 
+**Juan Pablo Rúa:**
+
+Fui responsable de desarrollar la funcionalidad que permite a los usuarios tomar fotografías de los residuos directamente desde la aplicación. Este trabajo me permitió profundizar en React Native, específicamente en el uso de la cámara del dispositivo y el manejo de permisos y archivos multimedia. Gracias a esto pude afianzar mis conocimientos en desarrollo móvil y en la interacción con componentes nativos.
+
 ## Productos/Servicios
 
 El producto principal es una app móvil multiplataforma que facilita el reporte ciudadano de residuos. Incluye funcionalidades como: clasificación automática de de desechos con IA, sistema de recompensas para incentivar la participación, y un panel administrativo para gestionar los reportes, Su diferenciación frente a otras soluciones radica en el enfoque local y la integración con servicios de recolección.
