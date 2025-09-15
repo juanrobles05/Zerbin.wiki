@@ -542,7 +542,7 @@ Recomendación de nombrado: archivos kebab-case o snake_case en minúsculas (log
 
 **3. Reglas concretas recomendadas (ejemplos y estándares aplicables)**
 
-Para Python / Backend
+**Para Python / Backend**
 
 •	Archivos/ módulos: snake_case.py (ej. report_service.py, model_loader.py)
 
@@ -557,7 +557,7 @@ Para Python / Backend
 •	API URLs: lowercase y plural (/api/v1/reports).
 
 
-Para JS / React Native (frontend)
+**Para JS / React Native (frontend)**
 
 •	Componentes React: PascalCase.js (ej. CameraScreen.js)
 
@@ -568,7 +568,7 @@ Para JS / React Native (frontend)
 •	Assets: kebab-case en minúsculas (background-landing.jpg).
 
 
-Branching / Git
+**Branching / Git**
 
 •	Rama principal: main o master para la versión estable.
 
@@ -585,7 +585,7 @@ Por qué: facilita búsqueda, automatización (CI por patrón de branch), y docu
 Ejemplo: feat(api): add report upload endpoint.
 
 
-API / Endpoints
+**API / Endpoints**
 
 •	Versionado: /api/v1/... (ya en su estructura)
 
