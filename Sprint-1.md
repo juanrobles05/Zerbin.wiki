@@ -655,7 +655,7 @@ Cada integrante trabajó en su respectiva rama de forma aislada, y cuando comple
 
 # Evidencias
 
-A continuación se adjunta evidencia de reuniones con el equipo de trabajo la discusión de temas relacionados con el desarrollo del proyecto:
+A continuación se adjunta evidencia de reuniones con el equipo de trabajo para la discusión de temas relacionados con el desarrollo del proyecto:
 
 <img width="1918" height="1037" alt="TESTIGO" src="https://github.com/user-attachments/assets/adaec833-9b5a-4dcd-88a7-ad4f2bf2cef4" />
 
