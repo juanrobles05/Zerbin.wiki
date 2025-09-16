@@ -791,3 +791,9 @@ A continuación se adjunta evidencia de reuniones con el equipo de trabajo para 
 <img width="1918" height="1037" alt="TESTIGO" src="https://github.com/user-attachments/assets/adaec833-9b5a-4dcd-88a7-ad4f2bf2cef4" />
 
 _Reunión programada por Google Meet_
+
+A continuación, se presenta evidencia del intento de reunión con el cliente. Sin embargo, este no se conectó ni informó ningún contratiempo:
+
+<img width="1366" height="655" alt="image" src="https://github.com/user-attachments/assets/d4c9b2c4-97ef-4766-8ce9-e851b4ec357d" />
+
+_Reunión programada por Google Meet_
