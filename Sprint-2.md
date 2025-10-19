@@ -8,7 +8,7 @@ El público objetivo son los ciudadanos de Medellín que buscan un canal rápido
 
 Nuestra propuesta de valor para los ciudadanos es una aplicación fácil de usar que permite reportar basuras con foto y geolocalización, generando un impacto positivo en su comunidad. Para las empresas recolectoras proponemos acceso a reportes centralizados, clasificados por tipo de residuo y con ubicación precisa, lo que optimiza tiempos y costos operativos.
 
-## Estrategia de Marketig.
+## Estrategia de Marketing.
 
 Tendremos campañas digitales en las redes sociales como Instagram, Facebook o TikTok con videos cortos sobre cómo usar la app y el impacto ambiental. Para tener mayor alcance usaremos Google Ads y pauta segmentada en Medellín. 
 
