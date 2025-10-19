@@ -133,14 +133,27 @@ A medida que avanza el año, se activan fuentes de ingresos escalonadas: primero
 | **Clientes o ventas estimados** | 0 | 0 | 0 | 1 entidad comunitaria | 2 comercios aliados | 1 piloto pagado + convocatoria | 1 empresa suscrita | 1 comercio adicional | 2 empresas suscritas | 2 empresas suscritas + publicidad | 3 empresas suscritas | 2 licencias institucionales |
 | **Ingresos (COP)** | $0 | $0 | $0 | $600.000 | $400.000 | $2.200.000 | $700.000 | $400.000 | $1.400.000 | $1.600.000 | $2.100.000 | $16.000.000 |
 | **Egresos (COP)** | $1.650.000 | $1.650.000 | $1.650.000 | $2.150.000 | $2.650.000 | $3.650.000 | $2.150.000 | $2.150.000 | $2.650.000 | $2.650.000 | $3.150.000 | $2.150.000 |
-| **Resultado mensual** | –$1.650.000 | –$1.650.000 | –$1.650.000 | –$1.550.000 | –$2.250.000 | –$1.450.000 | –$1.450.000 | –$1.750.000 | –$1.250.000 | –$1.050.000 | –$1.050.000 | **+$13.850.000** |
+| **Total** | –$1.650.000 | –$1.650.000 | –$1.650.000 | –$1.550.000 | –$2.250.000 | –$1.450.000 | –$1.450.000 | –$1.750.000 | –$1.250.000 | –$1.050.000 | –$1.050.000 | **+$13.850.000** |
 
 
 **Justificación estratégica**
----
 
 El resultado proyectado presenta una curva de inversión inicial y una recuperación significativa al cierre del año, lo cual es coherente con el comportamiento de plataformas tecnológicas emergentes. 
 
 Los egresos se mantienen estables y detallados por rubros (servidor en la nube, soporte técnico, dominio y atención operativa), cumpliendo con los requerimientos de costos operativos realistas. Los ingresos, por su parte, no dependen de una única fuente, sino de una estructura escalonada que inicia con micropagos comunitarios y culmina con licencias institucionales de alto impacto, lo que demuestra una estrategia de escalabilidad progresiva.
 
 Este enfoque permite argumentar ante el evaluador que Zerbin no busca una rentabilidad inmediata, sino construir una base de datos territorial, captar entidades interesadas en la trazabilidad de residuos y cerrar acuerdos institucionales de mayor valor, que sí permiten alcanzar el punto de equilibrio a partir del segundo año de operación.
+
+
+# Balance y punto de equilibrio
+
+<img width="1108" height="632" alt="magita" src="https://github.com/user-attachments/assets/4751aa35-2b8d-4379-bda3-b09453331dfd" />
+
+## Balance general y determinación del punto de equilibrio
+
+Al analizar la proyección financiera anual, se observa que los primeros once meses presentan una tendencia negativa debido al carácter de inversión inicial propio de proyectos tecnológicos que requieren construcción de comunidad, validación operativa y captación institucional antes de generar ingresos estables. Sin embargo, en el mes 12 se evidencia un salto significativo en los ingresos debido a la adquisición de licencias institucionales, lo cual permite alcanzar el punto de equilibrio y cerrar el año con flujo positivo.
+
+En términos de evaluación técnica, el punto de equilibrio se alcanza al finalizar el mes 12, momento en el que los ingresos acumulados se aproximan a igualar los egresos acumulados, reduciendo la pérdida neta a un margen manejable y demostrando que el modelo es escalable y sostenible en el corto plazo, siempre y cuando se logren acuerdos institucionales estratégicos.
+
+La gráfica anterior permite visualizar claramente la relación entre ingresos y egresos y evidencia el comportamiento esperado: curva de inversión → estabilización → salto institucional → equilibrio financiero. Esta secuencia es coherente con modelos SaaS gubernamentales.
+
