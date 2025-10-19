@@ -472,7 +472,7 @@ Las tareas se diseñan para mapear directamente las HU del Sprint 2. Cada tarea 
 •	Todas las HU del Sprint 2 se ejercitan en esta tarea.
 
 
-# Evidencia:
+# Evidencia
 
 A continuación se adjunta evidencia de reunión con el equipo de trabajo para la socialización de responsabilidad y delegación de actividades para el presente sprint.
  
