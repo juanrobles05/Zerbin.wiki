@@ -157,3 +157,250 @@ En términos de evaluación técnica, el punto de equilibrio se alcanza al final
 
 La gráfica anterior permite visualizar claramente la relación entre ingresos y egresos y evidencia el comportamiento esperado: curva de inversión → estabilización → salto institucional → equilibrio financiero. Esta secuencia es coherente con modelos SaaS gubernamentales.
 
+**Ademas:**
+
+•	Las proyecciones se realizaron de forma mensual, con lógica progresiva y sustentada en supuestos realistas sobre adopción del mercado.
+
+•	Se evidencia un punto de equilibrio, alcanzado en el mes 12, gracias a la activación de licencias institucionales de alto valor.
+
+•	La curva de ingresos sigue un comportamiento típico de producto digital emergente, justificando que la primera etapa es de penetración y no de retorno inmediato.
+
+•	Esto demuestra que el modelo sí tiene retorno de inversión, pero depende estratégicamente de la conexión con entidades públicas y privadas, lo cual está alineado con la propuesta de valor de Zerbin.
+
+
+## Evaluación de la estructura financiera: Balance, activos y sostenibilidad
+
+En coherencia con las proyecciones operativas y el estado de resultados estimado para el primer año, se establece un balance simplificado que permite identificar la estructura patrimonial de Zerbin. Los activos del proyecto están representados principalmente por el desarrollo de la plataforma tecnológica (considerado como activo intangible), los derechos de dominio y servidor, así como los recursos de operación en efectivo destinados a la ejecución del primer ciclo anual. No se proyecta una adquisición de activos físicos de alto valor, por lo que el componente intangible constituye la mayor parte del activo registrado.
+
+Respecto a los pasivos, el modelo financiero planteado para Zerbin privilegia una estructura de bajo endeudamiento. El proyecto se financia principalmente por capital propio y posibles fondos semilla o convocatorias no reembolsables, evitando compromisos crediticios que puedan comprometer la liquidez en etapas tempranas. Por lo tanto, los pasivos proyectados son mínimos o inexistentes durante el primer año de operación.
+
+El patrimonio se compone del capital aportado por los miembros del equipo de desarrollo y los recursos iniciales destinados a la etapa de preoperación. Este patrimonio se ajusta contablemente con el resultado del ejercicio anual, el cual, aunque presenta una pérdida controlada en la fase inicial, se considera una inversión estratégica en posicionamiento, adquisición de usuarios y validación institucional. Al cierre del primer año, dicha pérdida se reduce significativamente gracias a la entrada de licencias institucionales, lo que evidencia una transición hacia la sostenibilidad financiera.
+
+Esta configuración demuestra una estructura económica saludable, caracterizada por:
+
+•	Activos vinculados al núcleo tecnológico del proyecto.
+
+•	Pasivos limitados para no comprometer la liquidez operativa.
+
+•	Patrimonio ajustado progresivamente a medida que se incorporan ingresos institucionales recurrentes.
+
+Con esta lógica, el balance proyectado es coherente con los estados financieros presentados y responde al objetivo estratégico de construir un modelo escalable con bajo riesgo financiero y capacidad de crecimiento en ciclos posteriores.
+
+
+# Protocolo Pruebas de Usabilidad
+
+El objetivo del presente protocolo es evaluar la usabilidad, eficiencia y satisfacción del usuario al interactuar con las funcionalidades implementadas en el Sprint 2 de Zerbin. Se busca identificar barreras de interacción, errores de diseño, y puntos de fricción en los flujos principales de creación de reportes, clasificación manual y gestión de puntos. Los resultados permitirán priorizar mejoras en iteraciones futuras y validar que las HU cumplen con los requisitos de calidad esperados antes del despliegue público.
+
+El alcance se limita exclusivamente a las siguientes historias de usuario implementadas hasta la iteración 2:
+
+•	AI waste classification (clasificación automática de residuos mediante inteligencia artificial)
+
+•	Take photos of waste with camera (captura de fotografías desde la cámara del dispositivo)
+
+•	Auto GPS location (captura automática de coordenadas GPS)
+
+•	Send report to system (envío de reporte con imagen, ubicación y descripción al backend)
+
+•	Manual classification override (corrección manual de la clasificación propuesta por la IA antes del envío)
+
+•	Smart waste prioritization (asignación automática de prioridad basada en tipo de residuo, confianza de IA y tiempo transcurrido)
+
+•	Report without registration (creación de reportes sin autenticación, modo anónimo)
+
+•	Earn points and rewards (asignación de puntos al usuario por reportes exitosos)
+
+•	Manual location selection on map (selección manual de ubicación mediante mapa interactivo)
+
+•	Decomposition priority (priorización automática basada en tiempo estimado de descomposición del residuo)
+
+
+## Tareas de Usabilidad
+
+Las tareas se diseñan para mapear directamente las HU del Sprint 2. Cada tarea representa un objetivo real del usuario y se redacta en lenguaje claro y contextualizado.
+
+## Tarea 1: Crear un Reporte de Residuo con Captura de Imagen y Envío Automático
+
+**Objetivo:** Evaluar la capacidad del usuario para capturar una fotografía de residuo mediante la cámara, permitir que el sistema clasifique automáticamente el tipo de residuo, y enviar el reporte al sistema sin necesidad de registro.
+
+**Escenario contextual:** "Imagina que estás caminando por tu barrio y encuentras una botella de plástico abandonada en la acera. Deseas reportarla mediante Zerbin para que un recolector la recoja. No tienes cuenta en la aplicación, pero quieres contribuir de manera anónima."
+
+**Pasos solicitados por el moderador:**
+
+1.	Abrir la aplicación Zerbin en el dispositivo.
+2.	Navegar a la pantalla de creación de reporte (por ejemplo, botón "Reportar residuo").
+3.	Tomar una fotografía de un objeto de prueba (simulando el residuo) usando la cámara del dispositivo.
+4.	Confirmar la previsualización de la imagen.
+5.	Verificar que el sistema haya capturado automáticamente la ubicación GPS y la muestre en pantalla.
+6.	Revisar la clasificación automática sugerida por la IA (por ejemplo, "plastic" con 85 % de confianza).
+7.	Enviar el reporte sin realizar correcciones manuales.
+8.	Confirmar que aparece un mensaje de éxito ("Reporte enviado correctamente").
+
+**Tiempo máximo sugerido:** 120 segundos.
+
+**Criterios de éxito:**
+
+•	El participante completa el envío del reporte sin ayuda del moderador.
+•	La fotografía se captura y previsualiza correctamente.
+•	La ubicación GPS se obtiene automáticamente y se muestra al usuario.
+•	El reporte se envía al backend (verificable mediante logs o consulta a base de datos posterior).
+
+**Métricas que recoger:**
+
+•	Tiempo total desde apertura de pantalla de reporte hasta mensaje de confirmación.
+•	Número de intentos necesarios para capturar la foto.
+•	Número de errores (por ejemplo, fallo al obtener GPS, error de red).
+•	Tasa de abandono (participante no completa la tarea).
+•	Comentarios cualitativos sobre claridad de instrucciones en pantalla y retroalimentación del sistema.
+
+**Mapeo a HU:**
+
+•	Take photos of waste with camera
+•	Auto GPS location
+•	Send report to system
+•	AI waste classification
+•	Report without registration (anonymous reporting)
+
+
+## Tarea 2: Corregir Manualmente la Clasificación Propuesta por la IA Antes del Envío
+
+**Objetivo:** Evaluar la facilidad con que el usuario identifica y corrige una clasificación incorrecta sugerida por la IA utilizando el modal de selección manual (WasteTypeSelector).
+
+**Escenario contextual:** "Has tomado una foto de una lata de refresco metálica, pero la aplicación sugiere que el tipo de residuo es 'plastic'. Deseas corregir esta clasificación antes de enviar el reporte."
+
+**Pasos solicitados:**
+
+1.	Después de capturar la imagen (o usar imagen de galería), observar la clasificación sugerida por la IA en pantalla (por ejemplo, "plastic, 78 % confianza").
+2.	Tocar el botón o área que permita editar/corregir el tipo de residuo.
+3.	Abrir el modal de selección manual (WasteTypeSelector).
+4.	Revisar la lista de tipos de residuo disponibles (organic, plastic, glass, paper, cardboard, metal, electronic, hazardous, other).
+5.	Seleccionar el tipo correcto ("metal").
+6.	Confirmar la selección y verificar que el tipo actualizado se refleja en la pantalla de creación del reporte.
+7.	Enviar el reporte con la clasificación corregida.
+8.	Confirmar mensaje de éxito.
+
+**Tiempo máximo sugerido:** 90 segundos.
+
+**Criterios de éxito:**
+
+•	El participante localiza y activa el modal de corrección sin ayuda.
+•	Selecciona correctamente el tipo de residuo deseado.
+•	La interfaz refleja la corrección antes del envío.
+•	El reporte se envía al backend con el campo manual_classification correctamente poblado (verificable en logs o DB).
+
+**Métricas a recoger:**
+
+•	Tiempo desde visualización de clasificación incorrecta hasta confirmación de corrección.
+•	Número de intentos para encontrar el botón de corrección.
+•	Errores de selección (seleccionar tipo equivocado por confusión de iconos o etiquetas).
+•	Satisfacción subjetiva con la claridad del modal (escala Likert 1–5 en cuestionario post-tarea).
+
+**Mapeo a HU:**
+
+•	Manual classification override
+
+## Tarea 3: Crear un Reporte Seleccionando Manualmente la Ubicación en el Mapa
+
+**Objetivo:** Evaluar la usabilidad del selector de ubicación manual en mapa cuando el GPS no está disponible o el usuario desea reportar un residuo en una ubicación diferente a la actual.
+
+**Escenario contextual:** "Recuerdas haber visto un residuo peligroso (batería desechada) cerca de tu casa ayer, pero no tomaste foto en el momento. Ahora estás en casa y deseas reportar ese residuo indicando su ubicación aproximada en el mapa."
+
+**Pasos solicitados:**
+
+1.	Iniciar creación de reporte (sin tomar foto nueva, usar imagen de galería o imagen dummy).
+2.	En la pantalla de ubicación, optar por selección manual en lugar de GPS automático (tocar botón "Seleccionar en mapa").
+3.	Interactuar con el mapa interactivo (arrastrar pin, hacer zoom, buscar dirección si disponible).
+4.	Posicionar el pin en la ubicación deseada (se proporciona una dirección objetivo en el guion del moderador).
+5.	Confirmar la ubicación seleccionada.
+6.	Verificar que la aplicación muestre la dirección aproximada correspondiente al pin.
+7.	Continuar con el flujo de reporte (seleccionar tipo de residuo manualmente como "hazardous").
+8.	Enviar el reporte.
+
+**Tiempo máximo sugerido:** 150 segundos.
+
+**Criterios de éxito:**
+
+•	El participante activa el modo de selección manual sin dificultad.
+•	Posiciona el pin en la ubicación correcta con precisión razonable (margen de error ≤ 50 metros).
+•	La aplicación muestra dirección aproximada legible.
+•	El reporte se envía con coordenadas manuales correctas (verificable en DB).
+
+**Métricas a recoger:**
+
+•	Tiempo total para seleccionar ubicación y enviar reporte.
+•	Precisión de la ubicación seleccionada (comparación con coordenadas objetivo).
+•	Número de ajustes del pin (indicador de dificultad de interacción con mapa).
+•	Errores (por ejemplo, mapa no carga, pin no se puede arrastrar).
+•	Satisfacción con la interfaz del mapa (cuestionario post-tarea).
+
+**Mapeo a HU:**
+
+•	Manual location selection on map
+
+## Tarea 4: Verificar Visualización de Prioridad y Puntos Ganados Tras Envío de Reporte
+
+**Objetivo:** Evaluar si el usuario comprende el sistema de priorización automática de residuos y la asignación de puntos por reporte exitoso.
+
+**Escenario contextual:** "Acabas de enviar un reporte de un residuo orgánico (por ejemplo, restos de comida) con alta confianza de clasificación. Deseas verificar si el sistema asignó prioridad al reporte y si ganaste puntos por tu contribución."
+
+**Pasos solicitados:**
+
+1.	Completar el flujo de creación de reporte de un residuo orgánico (tarea similar a Tarea 1).
+2.	Después del mensaje de confirmación, navegar a la pantalla de historial de reportes o dashboard personal (si el usuario está registrado; si es anónimo, el moderador puede pedir que el participante imagine este paso o se le proporciona una cuenta demo preconfigurada).
+3.	Localizar el reporte recién enviado en la lista.
+4.	Observar el nivel de prioridad asignado (por ejemplo, etiqueta "High", "Medium" o "Low").
+5.	Observar los puntos ganados (si está en cuenta registrada, verificar incremento del contador de puntos en pantalla).
+6.	Opcionalmente, acceder a detalles del reporte para ver justificación de prioridad (por ejemplo, "Prioridad alta debido a tiempo de descomposición rápido").
+
+**Tiempo máximo sugerido:** 60 segundos.
+
+**Criterios de éxito:**
+
+•	El participante identifica la prioridad asignada al reporte sin ayuda.
+•	Comprende el significado de los niveles de prioridad (se pregunta verbalmente al final de la tarea).
+•	Localiza el contador de puntos o visualiza puntos ganados.
+•	Expresa satisfacción con la retroalimentación recibida (cuestionario post-tarea).
+
+**Métricas a recoger:**
+
+•	Tiempo para localizar prioridad y puntos.
+•	Comprensión correcta del sistema de prioridades (pregunta abierta: "¿Qué significa que tu reporte tiene prioridad alta?").
+•	Errores de navegación (dificultad para encontrar historial o detalles del reporte).
+
+**Mapeo a HU:**
+
+•	Smart waste prioritization
+•	Decomposition priority
+•	Earn points and rewards
+
+## Tarea 5: Crear Múltiples Reportes en Secuencia (Flujo Completo E2E)
+
+**Objetivo:** Evaluar la robustez del sistema y la experiencia del usuario al realizar múltiples reportes consecutivos (variando tipos de residuo y métodos de captura de imagen).
+
+**Escenario contextual:** "Durante tu recorrido por el barrio, encuentras tres tipos diferentes de residuos: una botella de vidrio, una bolsa de plástico y restos de papel. Deseas reportar los tres de manera consecutiva usando Zerbin."
+
+**Pasos solicitados:**
+
+1.	Reporte 1 (vidrio): tomar foto con cámara, aceptar clasificación de IA, enviar con GPS automático.
+2.	Reporte 2 (plástico): seleccionar imagen de galería (se proporciona imagen dummy), corregir clasificación de IA (por ejemplo, de "other" a "plastic"), enviar con GPS automático.
+3.	Reporte 3 (papel): tomar foto con cámara, seleccionar ubicación manual en mapa (diferente a ubicación actual), aceptar clasificación de IA, enviar.
+4.	Al finalizar, revisar historial y confirmar que los tres reportes aparecen listados con sus respectivas prioridades.
+
+**Tiempo máximo sugerido:** 300 segundos (5 minutos).
+
+**Criterios de éxito:**
+
+•	El participante completa los tres reportes sin errores críticos.
+•	Cada reporte se envía correctamente al backend (verificable en logs o DB).
+•	El usuario no experimenta confusión entre reportes (por ejemplo, mezcla de datos de un reporte con otro).
+•	El historial muestra los tres reportes con información correcta.
+
+**Métricas a recoger:**
+
+•	Tiempo total para completar los tres reportes.
+•	Número de errores (fallos de red, clasificación incorrecta no corregida, ubicación errónea).
+•	Tasa de éxito por reporte individual.
+•	Comentarios sobre fluidez y consistencia de la interfaz.
+
+**Mapeo a HU (integración de múltiples):**
+
+•	Todas las HU del Sprint 2 se ejercitan en esta tarea.
