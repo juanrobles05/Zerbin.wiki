@@ -46,3 +46,27 @@ Por último, habrá Activaciones en campo como talleres en universidades y coleg
 | **TOTAL** | **$600.000** | **$4.300.000** | **$4.900.000** |
 
 El presupuesto de pre-operación refleja los recursos mínimos necesarios para poner en marcha Zerbin antes de entrar a su fase operativa. Se priorizan inversiones en software, servicios técnicos y registros legales, ya que estos garantizan la viabilidad tecnológica y jurídica del proyecto. Los aportes propios del equipo se enfocan en tiempo y conocimiento, mientras que las demás fuentes corresponden a apoyos institucionales y convocatorias externas. Con esta estructura, se asegura que el producto pueda ser desarrollado, probado y difundido en el mercado con bases sólidas antes de iniciar su operación comercial.
+
+## Presupuesto de la operación
+
+### **Costos Fijos Mensuales**
+
+| Rubro | Valor mensual (COP) |
+|-------|---------------------|
+| Servidor en la nube | $250.000 |
+| Dominio web y mantenimiento técnico | $100.000 |
+| Soporte y actualización | $600.000 |
+| **Total costos fijos mensuales** | **$1.650.000** |
+
+---
+
+### **Costos Variables por Cliente o Actividad**
+
+| Rubro | Valor por unidad / cliente (COP) |
+|-------|----------------------------------|
+| Atención y soporte técnico por empresa suscrita | $100.000 |
+| Capacitaciones | $200.000 |
+| Material promocional adicional | $150.000 |
+| Aumento temporal de capacidad en la nube | $50.000 |
+
+**Total costos variables por cliente / actividad: ** $500.000
