@@ -792,3 +792,16 @@ TOTAL | $ 600.000 | $ 4.300.000 | $ 4.900.000
 </body>
 
 </html>
+
+| Rubro | Propio (equipo) | Otras fuentes (Universidad, convocatorias) | Total estimado |
+|-------|----------------|-------------------------------------------|----------------|
+| Personal (desarrollo, UX, tester, gestión – 6 personas voluntarias, sin costo salarial directo inicial) | $0 | $0 | $0 |
+| Equipos (laptops ya propias) | $0 | $0 | $0 |
+| Software (GitHub, Figma, hosting básico en la nube) | $0 | $500.000 | $500.000 |
+| Materiales (impresiones, material promocional básico) | $200.000 | $300.000 | $500.000 |
+| Salidas de campo (pruebas piloto en barrios de Medellín, transporte y logística) | $400.000 | $600.000 | $1.000.000 |
+| Material bibliográfico (referencias técnicas, papers, manuales) | $0 | $200.000 | $200.000 |
+| Publicaciones o registros de software (registro en SIC, marca, dominio web) | $0 | $1.000.000 | $1.000.000 |
+| Servicios técnicos (servidores en la nube – AWS Free Tier con upgrade a plan básico) | $0 | $1.200.000 | $1.200.000 |
+| Viajes (eventos de emprendimiento, networking) | $0 | $500.000 | $500.000 |
+| **TOTAL** | **$600.000** | **$4.300.000** | **$4.900.000** |
