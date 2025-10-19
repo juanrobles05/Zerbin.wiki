@@ -69,4 +69,4 @@ El presupuesto de pre-operación refleja los recursos mínimos necesarios para p
 | Material promocional adicional | $150.000 |
 | Aumento temporal de capacidad en la nube | $50.000 |
 
-**Total costos variables por cliente / actividad: ** $500.000
+**Total costos variables por cliente / actividad:** $500.000
