@@ -470,3 +470,11 @@ Las tareas se diseñan para mapear directamente las HU del Sprint 2. Cada tarea 
 **Mapeo a HU (integración de múltiples):**
 
 •	Todas las HU del Sprint 2 se ejercitan en esta tarea.
+
+
+# Evidencia:
+
+A continuación se adjunta evidencia de reunión con el equipo de trabajo para la socialización de responsabilidad y delegación de actividades para el presente sprint.
+ 
+<img width="1918" height="1037" alt="barny1" src="https://github.com/user-attachments/assets/d9db7eec-1f3e-478d-8210-79ed0910e0de" />
+
