@@ -227,12 +227,19 @@ Las tareas se diseñan para mapear directamente las HU del Sprint 2. Cada tarea 
 **Pasos solicitados por el moderador:**
 
 1.	Abrir la aplicación Zerbin en el dispositivo.
+
 2.	Navegar a la pantalla de creación de reporte (por ejemplo, botón "Reportar residuo").
+
 3.	Tomar una fotografía de un objeto de prueba (simulando el residuo) usando la cámara del dispositivo.
+
 4.	Confirmar la previsualización de la imagen.
+
 5.	Verificar que el sistema haya capturado automáticamente la ubicación GPS y la muestre en pantalla.
+
 6.	Revisar la clasificación automática sugerida por la IA (por ejemplo, "plastic" con 85 % de confianza).
+
 7.	Enviar el reporte sin realizar correcciones manuales.
+
 8.	Confirmar que aparece un mensaje de éxito ("Reporte enviado correctamente").
 
 **Tiempo máximo sugerido:** 120 segundos.
@@ -240,24 +247,35 @@ Las tareas se diseñan para mapear directamente las HU del Sprint 2. Cada tarea 
 **Criterios de éxito:**
 
 •	El participante completa el envío del reporte sin ayuda del moderador.
+
 •	La fotografía se captura y previsualiza correctamente.
+
 •	La ubicación GPS se obtiene automáticamente y se muestra al usuario.
+
 •	El reporte se envía al backend (verificable mediante logs o consulta a base de datos posterior).
 
 **Métricas que recoger:**
 
 •	Tiempo total desde apertura de pantalla de reporte hasta mensaje de confirmación.
+
 •	Número de intentos necesarios para capturar la foto.
+
 •	Número de errores (por ejemplo, fallo al obtener GPS, error de red).
+
 •	Tasa de abandono (participante no completa la tarea).
+
 •	Comentarios cualitativos sobre claridad de instrucciones en pantalla y retroalimentación del sistema.
 
 **Mapeo a HU:**
 
 •	Take photos of waste with camera
+
 •	Auto GPS location
+
 •	Send report to system
+
 •	AI waste classification
+
 •	Report without registration (anonymous reporting)
 
 
@@ -270,12 +288,19 @@ Las tareas se diseñan para mapear directamente las HU del Sprint 2. Cada tarea 
 **Pasos solicitados:**
 
 1.	Después de capturar la imagen (o usar imagen de galería), observar la clasificación sugerida por la IA en pantalla (por ejemplo, "plastic, 78 % confianza").
+
 2.	Tocar el botón o área que permita editar/corregir el tipo de residuo.
+
 3.	Abrir el modal de selección manual (WasteTypeSelector).
+
 4.	Revisar la lista de tipos de residuo disponibles (organic, plastic, glass, paper, cardboard, metal, electronic, hazardous, other).
+
 5.	Seleccionar el tipo correcto ("metal").
+
 6.	Confirmar la selección y verificar que el tipo actualizado se refleja en la pantalla de creación del reporte.
+
 7.	Enviar el reporte con la clasificación corregida.
+
 8.	Confirmar mensaje de éxito.
 
 **Tiempo máximo sugerido:** 90 segundos.
@@ -283,15 +308,21 @@ Las tareas se diseñan para mapear directamente las HU del Sprint 2. Cada tarea 
 **Criterios de éxito:**
 
 •	El participante localiza y activa el modal de corrección sin ayuda.
+
 •	Selecciona correctamente el tipo de residuo deseado.
+
 •	La interfaz refleja la corrección antes del envío.
+
 •	El reporte se envía al backend con el campo manual_classification correctamente poblado (verificable en logs o DB).
 
 **Métricas a recoger:**
 
 •	Tiempo desde visualización de clasificación incorrecta hasta confirmación de corrección.
+
 •	Número de intentos para encontrar el botón de corrección.
+
 •	Errores de selección (seleccionar tipo equivocado por confusión de iconos o etiquetas).
+
 •	Satisfacción subjetiva con la claridad del modal (escala Likert 1–5 en cuestionario post-tarea).
 
 **Mapeo a HU:**
@@ -307,12 +338,19 @@ Las tareas se diseñan para mapear directamente las HU del Sprint 2. Cada tarea 
 **Pasos solicitados:**
 
 1.	Iniciar creación de reporte (sin tomar foto nueva, usar imagen de galería o imagen dummy).
+
 2.	En la pantalla de ubicación, optar por selección manual en lugar de GPS automático (tocar botón "Seleccionar en mapa").
+
 3.	Interactuar con el mapa interactivo (arrastrar pin, hacer zoom, buscar dirección si disponible).
+
 4.	Posicionar el pin en la ubicación deseada (se proporciona una dirección objetivo en el guion del moderador).
+
 5.	Confirmar la ubicación seleccionada.
+
 6.	Verificar que la aplicación muestre la dirección aproximada correspondiente al pin.
+
 7.	Continuar con el flujo de reporte (seleccionar tipo de residuo manualmente como "hazardous").
+
 8.	Enviar el reporte.
 
 **Tiempo máximo sugerido:** 150 segundos.
@@ -320,16 +358,23 @@ Las tareas se diseñan para mapear directamente las HU del Sprint 2. Cada tarea 
 **Criterios de éxito:**
 
 •	El participante activa el modo de selección manual sin dificultad.
+
 •	Posiciona el pin en la ubicación correcta con precisión razonable (margen de error ≤ 50 metros).
+
 •	La aplicación muestra dirección aproximada legible.
+
 •	El reporte se envía con coordenadas manuales correctas (verificable en DB).
 
 **Métricas a recoger:**
 
 •	Tiempo total para seleccionar ubicación y enviar reporte.
+
 •	Precisión de la ubicación seleccionada (comparación con coordenadas objetivo).
+
 •	Número de ajustes del pin (indicador de dificultad de interacción con mapa).
+
 •	Errores (por ejemplo, mapa no carga, pin no se puede arrastrar).
+
 •	Satisfacción con la interfaz del mapa (cuestionario post-tarea).
 
 **Mapeo a HU:**
@@ -345,10 +390,15 @@ Las tareas se diseñan para mapear directamente las HU del Sprint 2. Cada tarea 
 **Pasos solicitados:**
 
 1.	Completar el flujo de creación de reporte de un residuo orgánico (tarea similar a Tarea 1).
+
 2.	Después del mensaje de confirmación, navegar a la pantalla de historial de reportes o dashboard personal (si el usuario está registrado; si es anónimo, el moderador puede pedir que el participante imagine este paso o se le proporciona una cuenta demo preconfigurada).
+
 3.	Localizar el reporte recién enviado en la lista.
+
 4.	Observar el nivel de prioridad asignado (por ejemplo, etiqueta "High", "Medium" o "Low").
+
 5.	Observar los puntos ganados (si está en cuenta registrada, verificar incremento del contador de puntos en pantalla).
+
 6.	Opcionalmente, acceder a detalles del reporte para ver justificación de prioridad (por ejemplo, "Prioridad alta debido a tiempo de descomposición rápido").
 
 **Tiempo máximo sugerido:** 60 segundos.
@@ -356,20 +406,27 @@ Las tareas se diseñan para mapear directamente las HU del Sprint 2. Cada tarea 
 **Criterios de éxito:**
 
 •	El participante identifica la prioridad asignada al reporte sin ayuda.
+
 •	Comprende el significado de los niveles de prioridad (se pregunta verbalmente al final de la tarea).
+
 •	Localiza el contador de puntos o visualiza puntos ganados.
+
 •	Expresa satisfacción con la retroalimentación recibida (cuestionario post-tarea).
 
 **Métricas a recoger:**
 
 •	Tiempo para localizar prioridad y puntos.
+
 •	Comprensión correcta del sistema de prioridades (pregunta abierta: "¿Qué significa que tu reporte tiene prioridad alta?").
+
 •	Errores de navegación (dificultad para encontrar historial o detalles del reporte).
 
 **Mapeo a HU:**
 
 •	Smart waste prioritization
+
 •	Decomposition priority
+
 •	Earn points and rewards
 
 ## Tarea 5: Crear Múltiples Reportes en Secuencia (Flujo Completo E2E)
@@ -381,8 +438,11 @@ Las tareas se diseñan para mapear directamente las HU del Sprint 2. Cada tarea 
 **Pasos solicitados:**
 
 1.	Reporte 1 (vidrio): tomar foto con cámara, aceptar clasificación de IA, enviar con GPS automático.
+
 2.	Reporte 2 (plástico): seleccionar imagen de galería (se proporciona imagen dummy), corregir clasificación de IA (por ejemplo, de "other" a "plastic"), enviar con GPS automático.
+
 3.	Reporte 3 (papel): tomar foto con cámara, seleccionar ubicación manual en mapa (diferente a ubicación actual), aceptar clasificación de IA, enviar.
+
 4.	Al finalizar, revisar historial y confirmar que los tres reportes aparecen listados con sus respectivas prioridades.
 
 **Tiempo máximo sugerido:** 300 segundos (5 minutos).
@@ -390,15 +450,21 @@ Las tareas se diseñan para mapear directamente las HU del Sprint 2. Cada tarea 
 **Criterios de éxito:**
 
 •	El participante completa los tres reportes sin errores críticos.
+
 •	Cada reporte se envía correctamente al backend (verificable en logs o DB).
+
 •	El usuario no experimenta confusión entre reportes (por ejemplo, mezcla de datos de un reporte con otro).
+
 •	El historial muestra los tres reportes con información correcta.
 
 **Métricas a recoger:**
 
 •	Tiempo total para completar los tres reportes.
+
 •	Número de errores (fallos de red, clasificación incorrecta no corregida, ubicación errónea).
+
 •	Tasa de éxito por reporte individual.
+
 •	Comentarios sobre fluidez y consistencia de la interfaz.
 
 **Mapeo a HU (integración de múltiples):**
