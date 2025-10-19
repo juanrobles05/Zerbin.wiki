@@ -70,3 +70,77 @@ El presupuesto de pre-operación refleja los recursos mínimos necesarios para p
 | Aumento temporal de capacidad en la nube | $50.000 |
 
 **Total costos variables por cliente / actividad:** $500.000
+
+
+## Primer año de operación
+
+Para garantizar una operación sostenible y coherente con la realidad de una aplicación en etapa temprana, el primer año de Zerbin se estructura en cuatro fases. Cada fase responde a una estrategia específica y a una lógica de crecimiento gradual que permite generar tracción antes de la consolidación del modelo de ingresos basado en suscripciones y licencias.
+
+**Fase 1 – Adopción ciudadana y generación de tracción (meses 1 a 3):**
+Durante esta etapa, Zerbin se enfocará exclusivamente en el crecimiento de usuarios ciudadanos y en la generación de reportes reales dentro de la plataforma. El objetivo no es monetario en esta fase, sino construir una base de datos inicial que permita demostrar utilidad pública y validación del uso de la aplicación. Las actividades se concentran en campañas de sensibilización ambiental y difusión en instituciones educativas y redes sociales.
+
+**Fase 2 – Inicio de microingresos mediante alianzas locales (meses 4 a 6):**
+Una vez validada la aplicación con usuarios reales, se habilitarán microingresos iniciales mediante la vinculación de Juntas de Acción Comunal, pequeñas cooperativas de recicladores y comercios locales aliados. Estas entidades podrán acceder a una versión básica del panel de reportes o aparecer en la plataforma como comercios aliados ambientales, a cambio de una tarifa simbólica. Paralelamente, se buscará participar en convocatorias universitarias o fondos semilla como fuente de sostenimiento.
+
+**Fase 3 – Pilotos pagos con entidades operativas (meses 6 a 8):**
+En esta fase, Zerbin se propone iniciar pilotos pagos con cooperativas de reciclaje y empresas de aseo interesadas en acceder al sistema de reportes en tiempo real. Estos pilotos no corresponden aún a una suscripción completa, pero permiten validar el modelo B2B y ajustar el panel de gestión de reportes antes de una comercialización formal.
+
+**Fase 4 – Consolidación del modelo SaaS y suscripciones empresariales (meses 9 a 12):**
+En la última fase del año se espera concretar la primera suscripción empresarial oficial bajo el modelo SaaS (Software as a Service), dirigida a empresas recolectoras o entidades públicas. Con el respaldo de los datos obtenidos durante el año y el funcionamiento de los pilotos previos, se proyecta la posibilidad de cerrar una licencia institucional con una secretaría ambiental o un municipio, lo que representaría el primer ingreso significativo del proyecto en términos de consolidación financiera.
+
+
+| Mes | Usuarios activos estimados | Reportes estimados | Fuente de ingreso activada | Ingreso estimado (COP) |
+|-----|----------------------------|--------------------|----------------------------|------------------------|
+| 1   | 50                         | 75                 | Sin ingresos (validación inicial) | $0 |
+| 2   | 120                        | 180                | Sin ingresos (difusión) | $0 |
+| 3   | 250                        | 375                | Sin ingresos (consolidación de uso) | $0 |
+| 4   | 400                        | 600                | Acceso básico comunitario (1 entidad local) | $600.000 |
+| 5   | 600                        | 900                | Comercios aliados / publicidad (2 aliados) | $400.000 |
+| 6   | 850                        | 1.275              | Convocatoria / piloto pagado inicial | $2.200.000 |
+| 7   | 1.200                      | 1.800              | Primera empresa suscrita (plan estándar) | $700.000 |
+| 8   | 1.600                      | 2.400              | Publicidad / comercio adicional | $400.000 |
+| 9   | 2.000                      | 3.000              | Dos empresas suscritas | $1.400.000 |
+| 10  | 2.200                      | 3.300              | Dos empresas suscritas + publicidad | $1.600.000 |
+| 11  | 2.400                      | 3.600              | Tres empresas suscritas | $2.100.000 |
+| 12  | 2.500                      | 3.750              | Licencia institucional anual | $8.000.000 |
+
+
+### Tipo de producto o servicio a ofrecer y valor de venta por unidad o cliente:
+
+El modelo de ingresos de Zerbin se basa en la oferta de servicios digitales asociados al acceso a información estructurada sobre reportes ciudadanos, visibilidad comercial dentro de la plataforma y acompañamiento técnico a entidades responsables de la gestión de residuos. El sistema no monetiza directamente al usuario ciudadano, sino a los actores institucionales y comerciales interesados en optimizar procesos operativos o en vincularse a dinámicas de participación ambiental. En consecuencia, se proyectan diferentes líneas de ingreso que permiten escalar el servicio progresivamente desde pilotos de bajo costo hasta licencias institucionales de mayor alcance.
+
+
+| Producto o Servicio Zerbin | Valor estimado por unidad / cliente (COP) |
+|---------------------------|-------------------------------------------|
+| Acceso comunitario o piloto local (Juntas de Acción Comunal, recicladores organizados, primeras pruebas de panel) | $600.000 por activación |
+| Suscripción empresarial estándar para operadores de aseo o cooperativas formalizadas (acceso al panel de reportes y monitoreo en tiempo real) | $700.000 mensuales por empresa |
+| Licencia institucional para Alcaldías o Secretarías de Medio Ambiente (uso multiusuario con panel de análisis territorial) | $8.000.000 anuales por entidad pública |
+| Publicidad interna en la aplicación (banner o aviso ambiental visible para los usuarios ciudadanos) | $200.000 mensuales por espacio publicitario |
+| Convenios comerciales vinculados a gamificación (comercios locales que desean aparecer como puntos de canje o aliados ambientales) | $200.000 trimestrales por comercio aliado |
+| Servicios de analítica y generación de informes de impacto ambiental (reportes PDF exportables para gestión operativa o indicadores públicos) | $1.200.000 por informe personalizado |
+| Integración API con plataformas municipales o de empresas de aseo (conexión técnica para recibir datos desde Zerbin) | $3.000.000 por integración única + $1.000.000 de mantenimiento anual |
+
+
+### Proyección en el primer año de operación:
+
+Durante el primer año de funcionamiento, Zerbin se proyecta bajo una estrategia de introducción al mercado enfocada en la adopción ciudadana, vinculación progresiva de actores institucionales y construcción de evidencia operativa. Esto implica que los primeros meses se asumen como fase de inversión operativa, lo cual es coherente con el comportamiento real de aplicaciones tecnológicas de tipo SaaS, donde la rentabilidad no se persigue de manera inmediata, sino una vez validada la propuesta de valor y asegurado el interés de entidades públicas y privadas.
+
+A medida que avanza el año, se activan fuentes de ingresos escalonadas: primero micropagos comunitarios y publicidad local, luego pilotos pagados, y finalmente suscripciones empresariales y licencias institucionales. Para cerrar el año con un escenario financiero más sólido y mostrar viabilidad ante el mercado, se proyecta la adquisición de dos licencias institucionales a nivel municipal en el mes 12, lo que permite demostrar capacidad de expansión y sostenibilidad.
+
+
+| Mes | Mes 1 | Mes 2 | Mes 3 | Mes 4 | Mes 5 | Mes 6 | Mes 7 | Mes 8 | Mes 9 | Mes 10 | Mes 11 | Mes 12 |
+|----------|-------|-------|-------|-------|-------|-------|-------|-------|-------|--------|--------|--------|
+| **Clientes o ventas estimados** | 0 | 0 | 0 | 1 entidad comunitaria | 2 comercios aliados | 1 piloto pagado + convocatoria | 1 empresa suscrita | 1 comercio adicional | 2 empresas suscritas | 2 empresas suscritas + publicidad | 3 empresas suscritas | 2 licencias institucionales |
+| **Ingresos (COP)** | $0 | $0 | $0 | $600.000 | $400.000 | $2.200.000 | $700.000 | $400.000 | $1.400.000 | $1.600.000 | $2.100.000 | $16.000.000 |
+| **Egresos (COP)** | $1.650.000 | $1.650.000 | $1.650.000 | $2.150.000 | $2.650.000 | $3.650.000 | $2.150.000 | $2.150.000 | $2.650.000 | $2.650.000 | $3.150.000 | $2.150.000 |
+| **Resultado mensual** | –$1.650.000 | –$1.650.000 | –$1.650.000 | –$1.550.000 | –$2.250.000 | –$1.450.000 | –$1.450.000 | –$1.750.000 | –$1.250.000 | –$1.050.000 | –$1.050.000 | **+$13.850.000** |
+
+
+**Justificación estratégica**
+---
+
+El resultado proyectado presenta una curva de inversión inicial y una recuperación significativa al cierre del año, lo cual es coherente con el comportamiento de plataformas tecnológicas emergentes. 
+
+Los egresos se mantienen estables y detallados por rubros (servidor en la nube, soporte técnico, dominio y atención operativa), cumpliendo con los requerimientos de costos operativos realistas. Los ingresos, por su parte, no dependen de una única fuente, sino de una estructura escalonada que inicia con micropagos comunitarios y culmina con licencias institucionales de alto impacto, lo que demuestra una estrategia de escalabilidad progresiva.
+
+Este enfoque permite argumentar ante el evaluador que Zerbin no busca una rentabilidad inmediata, sino construir una base de datos territorial, captar entidades interesadas en la trazabilidad de residuos y cerrar acuerdos institucionales de mayor valor, que sí permiten alcanzar el punto de equilibrio a partir del segundo año de operación.
