@@ -472,12 +472,6 @@ Las tareas se diseñan para mapear directamente las HU del Sprint 2. Cada tarea 
 •	Todas las HU del Sprint 2 se ejercitan en esta tarea.
 
 
-# Evidencia
-
-A continuación se adjunta evidencia de reunión con el equipo de trabajo para la socialización de responsabilidades y delegación de actividades para el presente sprint.
- 
-<img width="1918" height="1037" alt="barny1" src="https://github.com/user-attachments/assets/d9db7eec-1f3e-478d-8210-79ed0910e0de" />
-
 # Desarrollo de código
 
 ## Cumplimiento funcional
@@ -489,3 +483,10 @@ Durante el Sprint 2, las historias de usuario planificadas fueron desarrolladas 
 En cuanto a la gestión técnica, se hizo uso de Git como sistema de control de versiones para coordinar el trabajo colaborativo del equipo. Cada desarrollador trabajó sobre su rama individual y posteriormente, mediante pull requests, se integraron los cambios a la rama principal bajo revisión del Scrum Master. Este flujo permitió mantener una trazabilidad adecuada del código y evitar conflictos mayores durante el merge.
 
 El repositorio contiene el código correspondiente al MVP2, incluyendo las nuevas funcionalidades desarrolladas en este Sprint, así como los ajustes y refactorizaciones necesarias para garantizar coherencia entre los diferentes módulos del proyecto. Además, la estructura del repositorio se mantuvo organizada, facilitando la revisión, despliegue y futuras iteraciones.
+
+
+# Evidencia
+
+A continuación se adjunta evidencia de reunión con el equipo de trabajo para la socialización de responsabilidades y delegación de actividades para el presente sprint.
+ 
+<img width="1918" height="1037" alt="barny1" src="https://github.com/user-attachments/assets/d9db7eec-1f3e-478d-8210-79ed0910e0de" />
