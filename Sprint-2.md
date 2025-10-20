@@ -473,160 +473,22 @@ Las tareas se diseñan para mapear directamente las HU del Sprint 2. Cada tarea 
 
 # Pruebas Automáticas de Software
 
-## 1. Cobertura de Funcionalidades
+## 1. Estrategia de Pruebas
 
-### 1.1 Algoritmo de Clasificación de IA (AI Service)
-**Ubicación**: `backend/app/services/ai_service.py`
+El proyecto implementa una estrategia de pruebas automáticas que garantiza 
+la calidad y el buen funcionamiento de la aplicación.
 
-| Tipo de Prueba | Justificación |
-|----------------|---------------|
-| **Unitarias** | Validar que el modelo carga correctamente y clasifica imágenes según los tipos esperados (plastic, organic, glass, etc.) |
-| **Integración** | Verificar la interacción con el pipeline de transformers y el manejo correcto de imágenes en diferentes formatos |
-| **E2E** | Probar el flujo completo desde la captura de imagen en el frontend hasta obtener la clasificación en el backend |
+### 1.1 Tabla de Cobertura de Funcionalidades
 
-**Casos de prueba específicos**:
-- ✅ Clasificación correcta de residuos conocidos (plastic, glass, paper, organic)
-- ✅ Manejo de imágenes corruptas o inválidas
-- ✅ Respuesta con score de confianza dentro de rangos esperados (0-100%)
-- ✅ Tiempo de respuesta menor a 5 segundos
-- ✅ Carga perezosa del modelo (lazy loading)
-
----
-
-### 1.2 Sistema de Cálculo de Prioridades (Priority Service)
-**Ubicación**: `backend/app/services/priority_service.py`
-
-| Tipo de Prueba | Justificación |
-|----------------|---------------|
-| **Unitarias** | Validar lógica de cálculo de prioridad basada en tipo de residuo, tiempo de descomposición y confianza |
-| **Propiedades** | Verificar invariantes: prioridad siempre entre 1-3, días de descomposición > 0 |
-| **Integración** | Comprobar consultas a la base de datos para WasteClassification y fallback a heurísticas |
-
-**Casos de prueba específicos**:
-- ✅ Residuos orgánicos (food, fruit, meat) → Prioridad ALTA (3)
-- ✅ Residuos peligrosos (battery, e-waste, hazardous) → Prioridad ALTA (3)
-- ✅ Plástico y papel → Prioridad BAJA-MEDIA (1-2)
-- ✅ Cálculo correcto de peso por tiempo de exposición (< 24h, 24-72h, 72h-1week, > 1week)
-- ✅ Manejo de tipos desconocidos con fallback a prioridad baja
-- ✅ Generación de alertas urgentes cuando prioridad=3 y confianza≥75%
-
----
-
-### 1.3 Gestión de Reportes (Report Service)
-**Ubicación**: `backend/app/services/report_service.py`
-
-| Tipo de Prueba | Justificación |
-|----------------|---------------|
-| **Unitarias** | Validar creación de reportes con todos los campos requeridos |
-| **Integración** | Verificar interacción con ImageService, AIService, PriorityService y base de datos |
-| **E2E** | Probar flujo completo desde captura de imagen hasta persistencia y asignación de puntos |
-| **Performance** | Medir tiempo de procesamiento de reportes bajo carga |
-
-**Casos de prueba específicos**:
-- ✅ Creación exitosa de reporte con imagen, ubicación y clasificación IA
-- ✅ Cálculo automático de prioridad al crear reporte
-- ✅ Asignación correcta de puntos al usuario según tipo de residuo
-- ✅ Generación de alertas urgentes para residuos de alta prioridad
-- ✅ Actualización de estado de reporte (pending → in_progress → resolved)
-- ✅ Recálculo de prioridad cuando cambia la clasificación manual
-- ✅ Filtrado de reportes por status, waste_type y priority
-
----
-
-### 1.4 Servicio de Imágenes (Image Service)
-**Ubicación**: `backend/app/services/image_service.py`
-
-| Tipo de Prueba | Justificación |
-|----------------|---------------|
-| **Unitarias** | Validar compresión, validación de formato y tamaño de imágenes |
-| **Integración** | Verificar subida correcta a Supabase Storage y obtención de URL pública |
-| **Escenarios** | Probar manejo de errores de red, límites de tamaño, formatos no soportados |
-
-**Casos de prueba específicos**:
-- ✅ Validación de extensiones permitidas (.jpg, .jpeg, .png, .webp)
-- ✅ Rechazo de imágenes > 5MB
-- ✅ Compresión de imágenes manteniendo calidad configurable (default 80%)
-- ✅ Generación de nombres únicos para evitar colisiones
-- ✅ Manejo de errores de Supabase (cuota excedida, permisos)
-
----
-
-### 1.5 Flujo Completo de Usuario (Complete User Flow)
-**Descripción**: Desde apertura de cámara hasta envío de reporte
-
-| Tipo de Prueba | Justificación |
-|----------------|---------------|
-| **E2E** | Garantizar que todos los componentes interactúan correctamente en el flujo principal |
-| **Golden** | Mantener capturas de pantalla de referencia para detectar regresiones visuales |
-| **Performance** | Medir tiempo total del flujo y optimizar cuellos de botella |
-
-**Flujo probado**:
-1. Usuario abre CameraScreen
-2. Captura foto del residuo
-3. Sistema obtiene geolocalización automática
-4. Usuario confirma foto y ubicación
-5. Backend clasifica imagen con IA
-6. Sistema calcula prioridad automáticamente
-7. Usuario agrega descripción opcional
-8. Usuario corrige clasificación si es necesario
-9. Backend guarda reporte y asigna puntos
-10. Usuario recibe confirmación con puntos ganados
-
----
-
-### 1.6 Selección y Validación de Ubicación
-**Ubicación**: `frontend/src/components/location/LocationPicker.js`
-
-| Tipo de Prueba | Justificación |
-|----------------|---------------|
-| **Unitarias** | Validar coordenadas dentro de rangos válidos (lat: -90 a 90, lng: -180 a 180) |
-| **Integración** | Verificar obtención de dirección via reverse geocoding |
-| **E2E** | Probar flujo de selección manual en mapa cuando GPS no disponible |
-
-**Casos de prueba específicos**:
-- ✅ Obtención automática de ubicación GPS
-- ✅ Selección manual en mapa interactivo
-- ✅ Arrastre de marcador para ajustar posición
-- ✅ Obtención de dirección legible desde coordenadas
-- ✅ Centrado en ubicación actual con botón de GPS
-
----
-
-### 1.7 Sistema de Puntos y Recompensas
-**Ubicación**: `backend/app/api/v1/users.py`, `backend/app/services/report_service.py`
-
-| Tipo de Prueba | Justificación |
-|----------------|---------------|
-| **Unitarias** | Validar asignación correcta de puntos según tipo de residuo |
-| **Integración** | Verificar actualización de puntos en base de datos al resolver reportes |
-| **Escenarios** | Probar acumulación de puntos con múltiples reportes |
-
-**Casos de prueba específicos**:
-- ✅ Plastic = 10 puntos
-- ✅ Glass = 8 puntos
-- ✅ Metal = 12 puntos
-- ✅ Paper = 5 puntos
-- ✅ Organic = 3 puntos
-- ✅ Unknown/Default = 2 puntos
-- ✅ Puntos se asignan solo para reportes pending/resolved
-- ✅ Historial de puntos por reporte
-
----
-
-### 1.8 Corrección Manual de Clasificación
-**Ubicación**: `frontend/src/components/common/WasteTypeSelector.js`
-
-| Tipo de Prueba | Justificación |
-|----------------|---------------|
-| **Unitarias** | Validar selección de tipo correcto desde lista |
-| **Integración** | Verificar actualización del reporte con clasificación corregida |
-| **E2E** | Probar flujo completo de corrección: detectar error IA → corregir → recalcular prioridad |
-
-**Casos de prueba específicos**:
-- ✅ Mostrar sugerencia de IA destacada
-- ✅ Permitir selección de tipo alternativo
-- ✅ Actualizar campo manual_classification en backend
-- ✅ Recalcular prioridad con nuevo tipo seleccionado
+| Funcionalidad | Tipo de Prueba | Justificación |
+|---------------|----------------|---------------|
+| **Algoritmo de Clasificación IA** | • Unitarias<br>• Integración<br>• E2E | Argumentar por qué se escogió el tipo de prueba para la funcionalidad en particular: Es crítico validar que el modelo de IA clasifique correctamente los tipos de residuos (plastic, glass, organic, etc.) ya que de esto depende el cálculo de prioridad y la asignación de puntos. Las pruebas unitarias verifican el comportamiento del clasificador de forma aislada, las de integración validan la interacción con el pipeline de transformers, y las E2E aseguran el flujo completo desde el frontend. |
+| **Sistema de Cálculo de Prioridades** | • Unitarias<br>• Propiedades<br>• Integración | El algoritmo de priorización es fundamental para alertar residuos urgentes. Las pruebas unitarias validan la lógica de cálculo basada en tipo de residuo, tiempo de descomposición y confianza. Las pruebas de propiedades verifican invariantes (prioridad siempre 1-3, días>0). Las de integración comprueban la consulta a WasteClassification y el fallback a heurísticas. |
+| **Gestión de Reportes** | • Unitarias<br>• Integración<br>• E2E<br>• Performance | El flujo de creación de reportes integra múltiples servicios (Image, AI, Priority, DB). Las pruebas unitarias validan cada paso, las de integración verifican la coordinación entre servicios, las E2E prueban el flujo completo usuario-backend, y las de performance miden tiempos bajo carga. |
+| **Servicio de Imágenes** | • Unitarias<br>• Integración<br>• Escenarios | La validación y compresión de imágenes es crítica para la experiencia de usuario. Las pruebas unitarias verifican validación de formato/tamaño, las de integración prueban la subida a Supabase, y los escenarios cubren casos de error (red, cuota excedida). |
+| **Ubicación GPS y Selección Manual** | • Unitarias<br>• Integración<br>• E2E | La geolocalización es obligatoria para los reportes. Las pruebas unitarias validan coordenadas, las de integración verifican reverse geocoding, y las E2E prueban el flujo de selección manual cuando GPS falla. |
+| **Sistema de Puntos** | • Unitarias<br>• Integración<br>• Escenarios | El sistema de recompensas incentiva el uso de la app. Las pruebas unitarias validan el mapeo puntos-residuo, las de integración verifican actualización en BD, y los escenarios prueban acumulación con múltiples reportes. |
+| **Corrección Manual de Clasificación** | • Unitarias<br>• Integración<br>• E2E | Permite a usuarios corregir errores de IA. Las pruebas unitarias validan la selección del tipo correcto, las de integración verifican la actualización del reporte, y las E2E prueban el flujo completo incluyendo recálculo de prioridad. |
 
 ---
 
